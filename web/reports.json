@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-11-28",
+    "trends_br": [
+      {
+        "title": "Final da Libertadores e show de Seal no Nubank Parque mobilizam esquema especial de segurança na Zona Oeste de SP",
+        "traffic": "G1"
+      },
+      {
+        "title": "Festival de música e cultura ocupa o Parque da Genaro, na Zona Sul, neste sábado (28)",
+        "traffic": "Prefeitura"
+      },
+      {
+        "title": "Vai passar novela hoje? Confira como fica a programação com a Libertadores",
+        "traffic": "viva.com.br"
+      },
+      {
+        "title": "Apesar da chuva, Expo São Miguel 2026 reúne bom público na abertura do rodeio e show de Panda",
+        "traffic": "Prefeitura Municipal de São Miguel do Iguaçu"
+      },
+      {
+        "title": "Estudantes de Coxim viajam 253 km para ir ao cinema pela primeira vez",
+        "traffic": "Campo Grande News"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "“The Sound of Music” Milwaukee reviewed by Frank Meccia",
+        "original": "“The Sound of Music” Milwaukee reviewed by Frank Meccia",
+        "traffic": "AROUND THE TOWN CHICAGO"
+      },
+      {
+        "title": "Opinion | I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
+        "original": "Opinion | I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
+        "traffic": "The New York Times"
+      },
+      {
+        "title": "Deck the halls with jazz, Bach and a little crunk: Holiday music preview, part 1",
+        "original": "Deck the halls with jazz, Bach and a little crunk: Holiday music preview, part 1",
+        "traffic": "Evanston RoundTable"
+      },
+      {
+        "title": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
+        "original": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
+        "traffic": "CBS Sports"
+      },
+      {
+        "title": "By the numbers: 2026 O’Reilly Series, Truck Series season",
+        "original": "By the numbers: 2026 O’Reilly Series, Truck Series season",
+        "traffic": "NASCAR.com"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-11-27",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Where play meets music: Sony Interactive and Sony Music team up with LISA",
         "original": "Where play meets music: Sony Interactive and Sony Music team up with LISA",
         "traffic": "Sony Interactive Entertainment"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-10-29",
-    "trends_br": [
-      {
-        "title": "Os perrengues que marcaram show do BTS em São Paulo",
-        "traffic": "VEJA"
-      },
-      {
-        "title": "Na 17ª edição, Festival de Cinema Francês forma olhares no Brasil",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "Bem Bahia destaca cinema, artes visuais e música | SECOM - Secretaria de Comunicação Social",
-        "traffic": "ba.gov.br"
-      },
-      {
-        "title": "Festival do Cinema Brasileiro oferece ingressos a R$ 12 em todo o país; veja como funciona",
-        "traffic": "GZH"
-      },
-      {
-        "title": "BTS faz show grandioso e mais próximo dos fãs em retorno ao Brasil após sete anos",
-        "traffic": "Folha de S.Paulo"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "What a World Series title means to Milwaukee",
-        "original": "What a World Series title means to Milwaukee",
-        "traffic": "Brew Crew Ball"
-      },
-      {
-        "title": "The low-budget Brewers won the World Series – and exposed baseball’s biggest lie | Howard Bryant",
-        "original": "The low-budget Brewers won the World Series – and exposed baseball’s biggest lie | Howard Bryant",
-        "traffic": "The Guardian"
-      },
-      {
-        "title": "Ranking the last 10 World Series: Where does Brewers vs. Rays 2026 showdown land in the last decade?",
-        "original": "Ranking the last 10 World Series: Where does Brewers vs. Rays 2026 showdown land in the last decade?",
-        "traffic": "CBS Sports"
-      },
-      {
-        "title": "After dream season, Rays' World Series wishes crash back down to earth",
-        "original": "After dream season, Rays' World Series wishes crash back down to earth",
-        "traffic": "MLB.com"
-      },
-      {
-        "title": "Where to get copies of Brewers World Series championship front page",
-        "original": "Where to get copies of Brewers World Series championship front page",
-        "traffic": "Milwaukee Journal Sentinel"
       }
     ],
     "yt_br": [],
