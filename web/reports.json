@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-11-29",
+    "trends_br": [
+      {
+        "title": "Sob chuva, reclamações e tensões, Maria Bethânia se impõe em festival no Rio em show com canções de Roberto Carlos e duetos com Vanessa da Mata",
+        "traffic": "G1"
+      },
+      {
+        "title": "Resumo de ‘Quem Ama Cuida’: capítulos de 30/11 a 5/12/2026",
+        "traffic": "Capricho"
+      },
+      {
+        "title": "Kwesny e Daniel Lopes apresentam “KD o Show?” no Teatro Municipal na próxima quarta-feira (02)",
+        "traffic": "Prefeitura de São Pedro da Aldeia"
+      },
+      {
+        "title": "Burger King, Cacau Show e Ítalo são algumas empresas com vagas no Emprega Curitiba",
+        "traffic": "Prefeitura de Curitiba"
+      },
+      {
+        "title": "Expo São Miguel 2026 celebra os 65 anos do município com rodeio e show de Danilo & Davi",
+        "traffic": "Prefeitura Municipal de São Miguel do Iguaçu"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets",
+        "original": "Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets",
+        "traffic": "The Washington Post"
+      },
+      {
+        "title": "Survivor Series 2026 takeaways: Keys is angling for a shot at Reigns' title",
+        "original": "Survivor Series 2026 takeaways: Keys is angling for a shot at Reigns' title",
+        "traffic": "ESPN"
+      },
+      {
+        "title": "Music Reviews: ‘Fear of Music’ by Talking Heads (Box Set), plus Left Arm Tan and the High Spirits",
+        "original": "Music Reviews: ‘Fear of Music’ by Talking Heads (Box Set), plus Left Arm Tan and the High Spirits",
+        "traffic": "Americana Highways"
+      },
+      {
+        "title": "UH Hilo concert band returns after 20 years",
+        "original": "UH Hilo concert band returns after 20 years",
+        "traffic": "University of Hawaii System"
+      },
+      {
+        "title": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames",
+        "original": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames",
+        "traffic": "Bleacher Report"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-11-28",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Best of The Bay Music Fest canceled Sunday due to forecast",
         "original": "Best of The Bay Music Fest canceled Sunday due to forecast",
         "traffic": "ABC7 WWSB"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-10-30",
-    "trends_br": [
-      {
-        "title": "Filme colombiano vence Mostra Internacional de Cinema de São Paulo",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "Sítio arqueológico de 400 anos no RS recebe festival de cinema com sessões dentro de ruínas",
-        "traffic": "G1"
-      },
-      {
-        "title": "Que horas começa o show do BTS hoje em São Paulo? Veja horário desta sexta-feira",
-        "traffic": "Exame"
-      },
-      {
-        "title": "A Aposta do Cinema de Rua para Vencer a Era Digital? Charme e Hospitalidade",
-        "traffic": "Forbes Brasil"
-      },
-      {
-        "title": "Hugh Jackman e outros famosos lamentam a morte de Patrick Stewart",
-        "traffic": "CNN Brasil"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Watch LIVE: Milwaukee holding a parade for World Series champs",
-        "original": "Watch LIVE: Milwaukee holding a parade for World Series champs",
-        "traffic": "MLB.com"
-      },
-      {
-        "title": "Treasury Department announces new Series I bond rate of 5.51% for the next six months",
-        "original": "Treasury Department announces new Series I bond rate of 5.51% for the next six months",
-        "traffic": "CNBC"
-      },
-      {
-        "title": "LIVE | Milwaukee Brewers 2026 World Series Parade",
-        "original": "LIVE | Milwaukee Brewers 2026 World Series Parade",
-        "traffic": "WISN"
-      },
-      {
-        "title": "Opinion | I wondered what became of my high school music teacher. It was spooky.",
-        "original": "Opinion | I wondered what became of my high school music teacher. It was spooky.",
-        "traffic": "The Washington Post"
-      },
-      {
-        "title": "Where play meets music: Sony Interactive and Sony Music team up with LISA",
-        "original": "Where play meets music: Sony Interactive and Sony Music team up with LISA",
-        "traffic": "Sony Interactive Entertainment"
       }
     ],
     "yt_br": [],
