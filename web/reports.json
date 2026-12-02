@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-02",
+    "trends_br": [
+      {
+        "title": "Show Pink Floyd Eclipse é destaque no Teatro Mario Covas no dia 12 de dezembro",
+        "traffic": "Prefeitura de Caraguatatuba"
+      },
+      {
+        "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, quarta, 2 de dezembro",
+        "traffic": "Notícias da TV"
+      },
+      {
+        "title": "Chris Martin, vocalista do Coldplay, faz show beneficente no Theatro da Paz, em Belém",
+        "traffic": "G1"
+      },
+      {
+        "title": "Esporte, música e identidade brasileira dão o tom da abertura dos Jogos Internos do CNAT",
+        "traffic": "IFRN"
+      },
+      {
+        "title": "Samantha Jones apresenta show na Casa de Saberes Cego Aderaldo",
+        "traffic": "Governo do Estado do Ceará"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "I Get Paid to Watch TV & Movies—This Is What You Need to Watch This December",
+        "original": "I Get Paid to Watch TV & Movies—This Is What You Need to Watch This December",
+        "traffic": "Good Housekeeping"
+      },
+      {
+        "title": "Review: Everyone should listen to Roxy Music",
+        "original": "Review: Everyone should listen to Roxy Music",
+        "traffic": "The State News"
+      },
+      {
+        "title": "NPR Music Listener Poll: Vote for your favorite 2026 albums",
+        "original": "NPR Music Listener Poll: Vote for your favorite 2026 albums",
+        "traffic": "NPR"
+      },
+      {
+        "title": "Ilani is building a 6,400-seat 'entertainment complex' just outside Portland",
+        "original": "Ilani is building a 6,400-seat 'entertainment complex' just outside Portland",
+        "traffic": "OregonLive.com"
+      },
+      {
+        "title": "Roping for the Big Bucks in Vegas",
+        "original": "Roping for the Big Bucks in Vegas",
+        "traffic": "The Team Roping Journal"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-01",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Hollywood Music In Media Awards Nominations: ‘Michael,’ ‘The Odyssey’ & More",
         "original": "Hollywood Music In Media Awards Nominations: ‘Michael,’ ‘The Odyssey’ & More",
         "traffic": "Deadline"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-01",
-    "trends_br": [
-      {
-        "title": "Cinema chinês gratuito chega ao Espaço Expressa com quatro filmes em novembro",
-        "traffic": "Prefeitura de Jundiaí"
-      },
-      {
-        "title": "Ivete Sangalo cancela show em SP e remarca data; entenda o motivo",
-        "traffic": "Terra"
-      },
-      {
-        "title": "Em novembro, Emicida faz show gratuito no Museu do Hip Hop em Porto Alegre",
-        "traffic": "G1"
-      },
-      {
-        "title": "MARO encerra Encontros Musicais 2026 com show em BH",
-        "traffic": "Culturadoria"
-      },
-      {
-        "title": "Como o cinema de horror influenciou o visual de bandas de rock",
-        "traffic": "Rolling Stone Brasil"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Here Are Some of the Celebrities Running in the NYC Marathon",
-        "original": "Here Are Some of the Celebrities Running in the NYC Marathon",
-        "traffic": "The New York Times"
-      },
-      {
-        "title": "The Brewers won the World Series. These are your celebration stories.",
-        "original": "The Brewers won the World Series. These are your celebration stories.",
-        "traffic": "Milwaukee Journal Sentinel"
-      },
-      {
-        "title": "Juan Atkins, Co-Founder of Techno Music, Dies at 64",
-        "original": "Juan Atkins, Co-Founder of Techno Music, Dies at 64",
-        "traffic": "Pitchfork"
-      },
-      {
-        "title": "9 Inspiring Movies and Shows to Celebrate Native American Heritage Month",
-        "original": "9 Inspiring Movies and Shows to Celebrate Native American Heritage Month",
-        "traffic": "Netflix"
-      },
-      {
-        "title": "No. 3 Denver Sweeps Halloween Series vs. Omaha",
-        "original": "No. 3 Denver Sweeps Halloween Series vs. Omaha",
-        "traffic": "University of Denver Athletics"
       }
     ],
     "yt_br": [],
