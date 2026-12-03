@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-03",
+    "trends_br": [
+      {
+        "title": "Show de Edson Gomes, Festa Lá em Cima e cultura popular marcam a agenda musical de dezembro no Dragão do Mar",
+        "traffic": "Governo do Estado do Ceará"
+      },
+      {
+        "title": "Fila virtual para ingressos do show de Sandy e Junior passa de uma hora",
+        "traffic": "Extra online"
+      },
+      {
+        "title": "Programação do ‘Natal Iluminado 2026’ leva show gratuito de Hugo Rafael ao Centro de Sorocaba no dia 21 de dezembro – Agência de Notícias",
+        "traffic": "Prefeitura de Sorocaba"
+      },
+      {
+        "title": "Ouvir música no Spotify? Jamais!",
+        "traffic": "Jornal da Paraíba"
+      },
+      {
+        "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, quinta, 3 de dezembro",
+        "traffic": "Notícias da TV"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Best TV of 2026",
+        "original": "Best TV of 2026",
+        "traffic": "The New York Times"
+      },
+      {
+        "title": "Column: Music of 2026, to me",
+        "original": "Column: Music of 2026, to me",
+        "traffic": "The Daily Tar Heel"
+      },
+      {
+        "title": "Aikido Raises $370M Series C at a $4B Valuation",
+        "original": "Aikido Raises $370M Series C at a $4B Valuation",
+        "traffic": "Aikido Security"
+      },
+      {
+        "title": "You can’t allow Israel to use the Eurovision to “music wash\" its crimes",
+        "original": "You can’t allow Israel to use the Eurovision to “music wash\" its crimes",
+        "traffic": "Amnesty International"
+      },
+      {
+        "title": "Year in Music 2026: Fifth Annual Side Player Sidebar Survey",
+        "original": "Year in Music 2026: Fifth Annual Side Player Sidebar Survey",
+        "traffic": "Nashville Scene"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-02",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "A Deluge of (Loud, Twangy) Music Puts Twisted Teens on the Map",
         "original": "A Deluge of (Loud, Twangy) Music Puts Twisted Teens on the Map",
         "traffic": "The New York Times"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-02",
-    "trends_br": [
-      {
-        "title": "Rita Guedes, Gracyanne, Junno Andrade e Ticiane Pinheiro são eliminados da Dança dos Famosos",
-        "traffic": "UOL"
-      },
-      {
-        "title": "Nós descentralizamos o cinema no peito e na raça, afirma atriz Rejane Faria",
-        "traffic": "Brasil de Fato"
-      },
-      {
-        "title": "Belém sedia até domingo o 38º Festival Internacional de Música do Pará | Radioagência Nacional",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "Nicole Carrion une Brasil e Uruguai em show que celebra fronteira",
-        "traffic": "Diário Gaúcho"
-      },
-      {
-        "title": "Porto da Música chega à 7ª edição com apresentação gratuita de Clarissa Ferreira e Helô Marshall",
-        "traffic": "Sul 21"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "10 Acclaimed Horror Films and Shows That Have Critics Screaming",
-        "original": "10 Acclaimed Horror Films and Shows That Have Critics Screaming",
-        "traffic": "Netflix"
-      },
-      {
-        "title": "Taylor Swift & Jack Antonoff, Ludwig Göransson Nominated for Hollywood Music in Media Awards: Full List",
-        "original": "Taylor Swift & Jack Antonoff, Ludwig Göransson Nominated for Hollywood Music in Media Awards: Full List",
-        "traffic": "Billboard"
-      },
-      {
-        "title": "Farmer Music Center announces country star as first concert at new venue",
-        "original": "Farmer Music Center announces country star as first concert at new venue",
-        "traffic": "Cincinnati Enquirer"
-      },
-      {
-        "title": "When does 93.9 LITE FM start Christmas music? Their latest update",
-        "original": "When does 93.9 LITE FM start Christmas music? Their latest update",
-        "traffic": "NBC 5 Chicago"
-      },
-      {
-        "title": "Hollywood Music In Media Awards Nominations: ‘Michael,’ ‘The Odyssey’ & More",
-        "original": "Hollywood Music In Media Awards Nominations: ‘Michael,’ ‘The Odyssey’ & More",
-        "traffic": "Deadline"
       }
     ],
     "yt_br": [],
