@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-04",
+    "trends_br": [
+      {
+        "title": "Brasil terá Dia Nacional da Música Instrumental Hermeto Pascoal",
+        "traffic": "Senado Federal"
+      },
+      {
+        "title": "Cinema do Dragão recebe mostra com 18 longas de Aki Kaurismäki, um dos grandes diretores do cinema contemporâneo",
+        "traffic": "Governo do Estado do Ceará"
+      },
+      {
+        "title": "Show de Shakira em Balneário Camboriú tem metade dos ingressos vendidos; município detalha trânsito",
+        "traffic": "G1"
+      },
+      {
+        "title": "Bunkyo Cinema – Comunicado de Recesso",
+        "traffic": "Bunkyo"
+      },
+      {
+        "title": "Laguna recebe programação cultural com teatro, música e samba neste fim de semana",
+        "traffic": "Prefeitura de Laguna -"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Best and worst streaming Christmas movies of 2026",
+        "original": "Best and worst streaming Christmas movies of 2026",
+        "traffic": "The Seattle Times"
+      },
+      {
+        "title": "The Best Movies of 2026",
+        "original": "The Best Movies of 2026",
+        "traffic": "Variety"
+      },
+      {
+        "title": "The 20 Best TV Shows of 2026",
+        "original": "The 20 Best TV Shows of 2026",
+        "traffic": "Rolling Stone"
+      },
+      {
+        "title": "Zack Snyder’s '300' Prequel Series Is A Go At Netflix",
+        "original": "Zack Snyder’s '300' Prequel Series Is A Go At Netflix",
+        "traffic": "Deadline"
+      },
+      {
+        "title": "Music at Loyola Concert Series returns for a season of student performances",
+        "original": "Music at Loyola Concert Series returns for a season of student performances",
+        "traffic": "Loyola University Maryland"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-03",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "The Unruly World of Early Music",
         "original": "The Unruly World of Early Music",
         "traffic": "The UCLA Herb Alpert School of Music"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-03",
-    "trends_br": [
-      {
-        "title": "Programação especial homenageia os 40 anos de ‘A Música no Cinema’",
-        "traffic": "Comunica UFU"
-      },
-      {
-        "title": "Cinema estudantil de Alvorada é finalista com dois filmes em festival internacional no Rio de Janeiro",
-        "traffic": "Prefeitura Municipal Alvorada"
-      },
-      {
-        "title": "Ópera ‘Helena’, de João Gomes de Araújo, abre Festival de Música Erudita do Espírito Santo",
-        "traffic": "CONCERTO | Home"
-      },
-      {
-        "title": "Música brasileira é destaque na primeira edição de novembro da Quarta Cultural | Notícias | Cultura",
-        "traffic": "Prefeitura de Anápolis"
-      },
-      {
-        "title": "Sessão de cinema reúne 125 crianças atendidas por serviços da Secretaria de Saúde de Volta Redonda",
-        "traffic": "Prefeitura de Volta Redonda"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Penelope Cooper Series: Madagascar (Batch 01) Review",
-        "original": "Penelope Cooper Series: Madagascar (Batch 01) Review",
-        "traffic": "Breaking Bourbon"
-      },
-      {
-        "title": "An Alligator Swallowed an XBOX Series X – You Can Win It",
-        "original": "An Alligator Swallowed an XBOX Series X – You Can Win It",
-        "traffic": "XBOX Wire"
-      },
-      {
-        "title": "American Dance and Music Celebrates its 20th Anniversary",
-        "original": "American Dance and Music Celebrates its 20th Anniversary",
-        "traffic": "The Santa Barbara Independent"
-      },
-      {
-        "title": "Dodge returns to NASCAR Cup Series in 2027 with Kaulig Racing",
-        "original": "Dodge returns to NASCAR Cup Series in 2027 with Kaulig Racing",
-        "traffic": "NASCAR.com"
-      },
-      {
-        "title": "A Deluge of (Loud, Twangy) Music Puts Twisted Teens on the Map",
-        "original": "A Deluge of (Loud, Twangy) Music Puts Twisted Teens on the Map",
-        "traffic": "The New York Times"
       }
     ],
     "yt_br": [],
