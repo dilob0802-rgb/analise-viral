@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-05",
+    "trends_br": [
+      {
+        "title": "Com apoio da iniciativa privada, abertura do Natal traz show da Boiadeirinha – CGNotícias",
+        "traffic": "Prefeitura de Campo Grande"
+      },
+      {
+        "title": "Três longas-metragens disputam a mostra competitiva do 7º Festival Cinema Negro em Ação",
+        "traffic": "cultura RS"
+      },
+      {
+        "title": "Drake faz show virtual em ‘Fortnite’ neste sábado (5)",
+        "traffic": "Billboard Brasil"
+      },
+      {
+        "title": "Salas de cinema da Fundação Cultural impulsionam o acesso ao audiovisual no Pará",
+        "traffic": "Agência Pará de Notícias"
+      },
+      {
+        "title": "Luisa Périssé lança música e clipe, e diz que cantar é 'uma brincadeira séria'",
+        "traffic": "UOL"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Viola Davis Exits As Lead Of Paramount+ Series 'Ascent' (Exclusive)",
+        "original": "Viola Davis Exits As Lead Of Paramount+ Series 'Ascent' (Exclusive)",
+        "traffic": "Deadline"
+      },
+      {
+        "title": "YouTube cracks down on AI-generated music",
+        "original": "YouTube cracks down on AI-generated music",
+        "traffic": "Axios"
+      },
+      {
+        "title": "It’s The Most Wonderful Time of the Year—for New Music",
+        "original": "It’s The Most Wonderful Time of the Year—for New Music",
+        "traffic": "Christianity Today"
+      },
+      {
+        "title": "ENTERTAINMENT: ‘Celtic Christmas,’ ‘Amahl’ among holiday performances",
+        "original": "ENTERTAINMENT: ‘Celtic Christmas,’ ‘Amahl’ among holiday performances",
+        "traffic": "The Arkansas Democrat-Gazette"
+      },
+      {
+        "title": "The 10 Best Movies of 2026",
+        "original": "The 10 Best Movies of 2026",
+        "traffic": "Time Magazine"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-04",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Alumnus makes $1 million gift to UC College-Conservatory of Music",
         "original": "Alumnus makes $1 million gift to UC College-Conservatory of Music",
         "traffic": "University of Cincinnati"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-04",
-    "trends_br": [
-      {
-        "title": "Jorge e Mateus: o que prefeitura alegou ao cancelar show após apoio a Flávio",
-        "traffic": "G1"
-      },
-      {
-        "title": "Quinta no Cinema abre programação de novembro com exibição do curta “Dudu e o Lápis Cor da Pele”",
-        "traffic": "Prefeitura de Anápolis"
-      },
-      {
-        "title": "Durante uma semana, Penedo celebra o audiovisual brasileiro com Circuito de Cinema",
-        "traffic": "Prefeitura de Penedo / AL"
-      },
-      {
-        "title": "Música Popular na Biblioteca (MPB) apresenta Yago O'Próprio na Biblioteca Monteiro Lobato na terça (10)",
-        "traffic": "Prefeitura de São Paulo"
-      },
-      {
-        "title": "Com legislação em vigor, autistas passam a contar com sessões de cinema adaptadas",
-        "traffic": "Assembleia Legislativa do Estado de Mato Grosso"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "‘Christmas at the Kringles’ and the Joy of Bad Christmas Movies",
-        "original": "‘Christmas at the Kringles’ and the Joy of Bad Christmas Movies",
-        "traffic": "The Cornell Daily Sun"
-      },
-      {
-        "title": "Phoenix Heads To N.C. A&T For Final CAA Series",
-        "original": "Phoenix Heads To N.C. A&T For Final CAA Series",
-        "traffic": "Elon University Athletics"
-      },
-      {
-        "title": "Nathan Johnson Made Dragon Ball Z Music Before Texas Attorney General Win",
-        "original": "Nathan Johnson Made Dragon Ball Z Music Before Texas Attorney General Win",
-        "traffic": "Variety"
-      },
-      {
-        "title": "UWF Dr. Grier Williams School of Music presents \"Sunshine and Clouds,\" a special musical event featuring the UWF Singers, Concert Choir, Runge Strings and Guests",
-        "original": "UWF Dr. Grier Williams School of Music presents \"Sunshine and Clouds,\" a special musical event featuring the UWF Singers, Concert Choir, Runge Strings and Guests",
-        "traffic": "University of West Florida"
-      },
-      {
-        "title": "The Unruly World of Early Music",
-        "original": "The Unruly World of Early Music",
-        "traffic": "The UCLA Herb Alpert School of Music"
       }
     ],
     "yt_br": [],
