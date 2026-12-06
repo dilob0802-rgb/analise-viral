@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-06",
+    "trends_br": [
+      {
+        "title": "Popó vence dupla de gêmeos por nocaute no Fight Music Show e mantém invencibilidade",
+        "traffic": "ESPN Brasil"
+      },
+      {
+        "title": "Parque Tingui estreia espetáculo Show das Águas e entra no circuito natalino de Curitiba",
+        "traffic": "Prefeitura de Curitiba"
+      },
+      {
+        "title": "Casal denuncia agressão e homofobia durante show de Lauana Prado em BH",
+        "traffic": "G1"
+      },
+      {
+        "title": "Natal Brasilidade movimenta o Centro de Maricá com show gratuito de Caju Pra Baixo",
+        "traffic": "Prefeitura de Maricá"
+      },
+      {
+        "title": "Shakira fará show pago no Réveillon de Balneário Camboriú, com ingresso de até R$ 2.810",
+        "traffic": "Exame"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Kentucky Football Bound for the 2026 Liberty Mutual Music City Bowl",
+        "original": "Kentucky Football Bound for the 2026 Liberty Mutual Music City Bowl",
+        "traffic": "UKAthletics"
+      },
+      {
+        "title": "Mortality gap between Black and white Americans has narrowed, research shows",
+        "original": "Mortality gap between Black and white Americans has narrowed, research shows",
+        "traffic": "NPR"
+      },
+      {
+        "title": "Part-time Cup Series drivers with victories since 2000",
+        "original": "Part-time Cup Series drivers with victories since 2000",
+        "traffic": "NASCAR.com"
+      },
+      {
+        "title": "Jodi’s Journal: The series I didn’t intend to write",
+        "original": "Jodi’s Journal: The series I didn’t intend to write",
+        "traffic": "SiouxFalls.Business"
+      },
+      {
+        "title": "Opinion | Giving Thanks for the Beach Boys’ Relatable Teen Music",
+        "original": "Opinion | Giving Thanks for the Beach Boys’ Relatable Teen Music",
+        "traffic": "WSJ"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-05",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Savannah Porchfest to bring live music to Baldwin Park",
         "original": "Savannah Porchfest to bring live music to Baldwin Park",
         "traffic": "WTOC"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-05",
-    "trends_br": [
-      {
-        "title": "Outro Canal: Globo busca atores novatos para lançar em novela estrelada por Marina Ruy Barbosa",
-        "traffic": "UOL"
-      },
-      {
-        "title": "Carol Pacheco homenageia Rita Lee em show no Teatro Marília",
-        "traffic": "Prefeitura de Belo Horizonte"
-      },
-      {
-        "title": "Oficinas de audiovisual dão início à programação da 16ª Mostra de Cinema e Direitos Humanos nas cinco regiões",
-        "traffic": "GOV.BR"
-      },
-      {
-        "title": "Cinema mineiro impulsiona oportunidades no audiovisual",
-        "traffic": "FIEMG"
-      },
-      {
-        "title": "Cinema Brasileiro: conheça 5 filmes que falam de ciência",
-        "traffic": "Fundação Oswaldo Cruz (Fiocruz)"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "My Music Row Story: Big Machine Music’s Alex Heddle",
-        "original": "My Music Row Story: Big Machine Music’s Alex Heddle",
-        "traffic": "MusicRow.com"
-      },
-      {
-        "title": "Now We Act -- a new series",
-        "original": "Now We Act -- a new series",
-        "traffic": "Thinking about... | Timothy Snyder"
-      },
-      {
-        "title": "Panther football announces future home-and-home series with Weber State and NAU",
-        "original": "Panther football announces future home-and-home series with Weber State and NAU",
-        "traffic": "UNI Athletics"
-      },
-      {
-        "title": "Middle Path medleys: Students share their favorite fall music",
-        "original": "Middle Path medleys: Students share their favorite fall music",
-        "traffic": "The Kenyon Collegian"
-      },
-      {
-        "title": "Alumnus makes $1 million gift to UC College-Conservatory of Music",
-        "original": "Alumnus makes $1 million gift to UC College-Conservatory of Music",
-        "traffic": "University of Cincinnati"
       }
     ],
     "yt_br": [],
