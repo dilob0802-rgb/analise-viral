@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-08",
+    "trends_br": [
+      {
+        "title": "Inscrições para o Prêmio Açorianos de Música 2026 terminam nesta terça",
+        "traffic": "Prefeitura de Porto Alegre"
+      },
+      {
+        "title": "Dança dos Famosos 2026: confira quem são os finalistas e reveja as apresentações",
+        "traffic": "Gshow"
+      },
+      {
+        "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, terça, 8 de dezembro",
+        "traffic": "Notícias da TV"
+      },
+      {
+        "title": "Show de Ginástica reúne 342 alunos no Guanandizão – CGNotícias",
+        "traffic": "Prefeitura de Campo Grande"
+      },
+      {
+        "title": "Videoteca Lúcio Braun exibe Mostra (R)Existe Cinema em Ubatuba nesta quinta-feira",
+        "traffic": "Prefeitura de Caraguatatuba"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "New music venue, Stumptown Music Hall, to open April 2027 at former Lloyd Center site",
+        "original": "New music venue, Stumptown Music Hall, to open April 2027 at former Lloyd Center site",
+        "traffic": "KATU"
+      },
+      {
+        "title": "The 10 Best Movies of 2026—and Where They’re Streaming",
+        "original": "The 10 Best Movies of 2026—and Where They’re Streaming",
+        "traffic": "Slate"
+      },
+      {
+        "title": "New Concert Venue at Lloyd Center Will Be Named Stumptown Music Hall and Open in April",
+        "original": "New Concert Venue at Lloyd Center Will Be Named Stumptown Music Hall and Open in April",
+        "traffic": "Willamette Week"
+      },
+      {
+        "title": "Music Community Invited to Year-End Quarterly Meetup on Dec. 9",
+        "original": "Music Community Invited to Year-End Quarterly Meetup on Dec. 9",
+        "traffic": "City of Huntsville (.gov)"
+      },
+      {
+        "title": "NPR Music's 26 best albums of 2026",
+        "original": "NPR Music's 26 best albums of 2026",
+        "traffic": "NPR"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-06",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Gulls Look to Even Series with Silver Knights",
         "original": "Gulls Look to Even Series with Silver Knights",
         "traffic": "San Diego Gulls"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-06",
-    "trends_br": [
-      {
-        "title": "Melody cancela show em festa de influencer de 15 anos, e MCs Daniel e Mirella se oferecem para evento; entenda o caso",
-        "traffic": "G1"
-      },
-      {
-        "title": "Melody cancela show em festa de 15 anos, jovem chora e famosos apoiam",
-        "traffic": "CNN Brasil"
-      },
-      {
-        "title": "Teatro Municipal traz música clássica e cultura pop para novembro",
-        "traffic": "Prefeitura de Ubatuba"
-      },
-      {
-        "title": "Circuito Penedo de Cinema 2026 começa na segunda-feira, 9. Confira programação completa aqui",
-        "traffic": "Prefeitura de Penedo / AL"
-      },
-      {
-        "title": "Festival de Cinema Francês do Brasil chega com 20 títulos em 11 salas de cinema paulistanas",
-        "traffic": "Prefeitura de São Paulo"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Fall Friday Open Music Thread",
-        "original": "Fall Friday Open Music Thread",
-        "traffic": "Lookout Landing"
-      },
-      {
-        "title": "Jess Williamson Channeled Her Sadness Into Music. Can She Do the Same With Her Happiness?",
-        "original": "Jess Williamson Channeled Her Sadness Into Music. Can She Do the Same With Her Happiness?",
-        "traffic": "Texas Monthly"
-      },
-      {
-        "title": "The Quintessential Fall Series",
-        "original": "The Quintessential Fall Series",
-        "traffic": "The Cornell Daily Sun"
-      },
-      {
-        "title": "Violent, property crime victimization rates fell in 2025, federal data shows",
-        "original": "Violent, property crime victimization rates fell in 2025, federal data shows",
-        "traffic": "Stateline"
-      },
-      {
-        "title": "Savannah Porchfest to bring live music to Baldwin Park",
-        "original": "Savannah Porchfest to bring live music to Baldwin Park",
-        "traffic": "WTOC"
       }
     ],
     "yt_br": [],
