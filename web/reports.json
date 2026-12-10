@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-10",
+    "trends_br": [
+      {
+        "title": "Panorama Coisa de Cinema exibe longa sobre povo kariri-xocó no DF",
+        "traffic": "Agência Brasil"
+      },
+      {
+        "title": "Resumo de Por Você: Próximo capítulo da novela, quinta, 10 de dezembro",
+        "traffic": "Notícias da TV"
+      },
+      {
+        "title": "Cinema ao ar livre com “O Touro Ferdinando” e apresentação do Coral Jovem Adventista de Anápolis são atrações do Natalino nesta quarta-feira (9) | Notícias | Cultura",
+        "traffic": "Prefeitura de Anápolis"
+      },
+      {
+        "title": "Ufal e Universidade Nova de Lisboa promovem curso de extensão sobre cinema e filosofia latino-americanos",
+        "traffic": "Universidade Federal de Alagoas"
+      },
+      {
+        "title": "Xuxa anuncia show da turnê 'O Último Voo da Nave' em Salvador",
+        "traffic": "G1"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Music Institute to pay tribute to Martin Luther King, Jr. at free concert Jan.17 at Nichols Concert Hall",
+        "original": "Music Institute to pay tribute to Martin Luther King, Jr. at free concert Jan.17 at Nichols Concert Hall",
+        "traffic": "Evanston RoundTable"
+      },
+      {
+        "title": "Shedeur Sanders shows off command of offense, ‘next-level quarterbacking’ in return to starting role",
+        "original": "Shedeur Sanders shows off command of offense, ‘next-level quarterbacking’ in return to starting role",
+        "traffic": "BrownsZone with Scott Petrak -"
+      },
+      {
+        "title": "WPR Music Album of the Week: ‘Winter’ from Cellist Raphaela Gromes",
+        "original": "WPR Music Album of the Week: ‘Winter’ from Cellist Raphaela Gromes",
+        "traffic": "WPR"
+      },
+      {
+        "title": "Experts at St. Olaf: Music Awards",
+        "original": "Experts at St. Olaf: Music Awards",
+        "traffic": "St. Olaf College"
+      },
+      {
+        "title": "'Beloved' music teacher at Round Lake Park elementary school dies unexpectedly, district cancels classes",
+        "original": "'Beloved' music teacher at Round Lake Park elementary school dies unexpectedly, district cancels classes",
+        "traffic": "Lake and McHenry County Scanner"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-08",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Azacitidine Plus Ruxolitinib Shows Durable Responses in Myelofibrosis",
         "original": "Azacitidine Plus Ruxolitinib Shows Durable Responses in Myelofibrosis",
         "traffic": "CancerNetwork"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-07",
-    "trends_br": [
-      {
-        "title": "Mostra de Cinema Adelia Sampaio homenageará cineastas de duas gerações",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "MIS exibe 'Sirât', de Oliver Laxe, com debate no Ciclo de Cinema e Psicanálise",
-        "traffic": "Folha de S.Paulo"
-      },
-      {
-        "title": "Palestra show reúne comunidade para refletir sobre prevenção e cuidado com a saúde",
-        "traffic": "MUNICÍPIO de Jardinópolis"
-      },
-      {
-        "title": "Zé Felipe compartilha pane em jatinho e cancela show na festa do influenciador Alvaro Xaro; vídeo",
-        "traffic": "O GLOBO"
-      },
-      {
-        "title": "Festival Fortaleza de Cinema abre laboratório gratuito para novos cineastas",
-        "traffic": "OpiniãoCE"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Kaden Honeycutt wins Craftsman Truck Series finale to secure 2026 championship",
-        "original": "Kaden Honeycutt wins Craftsman Truck Series finale to secure 2026 championship",
-        "traffic": "NASCAR.com"
-      },
-      {
-        "title": "10 forgotten sci-fi and horror movies added to Tubi in November 2026 you can stream for free",
-        "original": "10 forgotten sci-fi and horror movies added to Tubi in November 2026 you can stream for free",
-        "traffic": "Substack"
-      },
-      {
-        "title": "NOTES: No. 10 NoDak looks for series win against No. 5 WMU - University of North Dakota Athletics",
-        "original": "NOTES: No. 10 NoDak looks for series win against No. 5 WMU - University of North Dakota Athletics",
-        "traffic": "University of North Dakota Athletics"
-      },
-      {
-        "title": "Cleveland Clinic Trial Shows Novel Lipoprotein(a) Drug Did Not Reduce Major Cardiovascular Events After Nearly 5 Years",
-        "original": "Cleveland Clinic Trial Shows Novel Lipoprotein(a) Drug Did Not Reduce Major Cardiovascular Events After Nearly 5 Years",
-        "traffic": "Cleveland Clinic Newsroom"
-      },
-      {
-        "title": "Gulls Look to Even Series with Silver Knights",
-        "original": "Gulls Look to Even Series with Silver Knights",
-        "traffic": "San Diego Gulls"
       }
     ],
     "yt_br": [],
