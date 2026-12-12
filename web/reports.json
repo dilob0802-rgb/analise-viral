@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-12",
+    "trends_br": [
+      {
+        "title": "Programação do Natalino deste final de semana terá filmes, show de talentos, pista de patinação e muita diversão",
+        "traffic": "Prefeitura de Anápolis"
+      },
+      {
+        "title": "Rede de cinema vende ingressos e pipoca por R$ 12 cada neste sábado",
+        "traffic": "Guia Folha"
+      },
+      {
+        "title": "Vila Natalina de Gravatá reúne música, cultura e encanto em noite especial de celebração",
+        "traffic": "Prefeitura de Gravatá"
+      },
+      {
+        "title": "Dia de cinema vira experiência inesquecível para estudantes da rede municipal",
+        "traffic": "Prefeitura de São Vicente"
+      },
+      {
+        "title": "Rogério Flausino, vocalista do Jota Quest, explicou o motivo do cancelamento do show que a banda faria no casamento de Viih Tube e Eliezer. Em entrevista ao “g1 Ouviu”, divulgada nesta quinta-feira (10), o cantor afirmou que houve um “incômodo” entre o",
+        "traffic": "Instagram"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The Best Ten TV Shows of 2026",
+        "original": "The Best Ten TV Shows of 2026",
+        "traffic": "The New Yorker"
+      },
+      {
+        "title": "Champions Blue Board Reviews Updated Vision for Sports and Entertainment District, Kroger Field Enhancements",
+        "original": "Champions Blue Board Reviews Updated Vision for Sports and Entertainment District, Kroger Field Enhancements",
+        "traffic": "UKAthletics"
+      },
+      {
+        "title": "The Worst Movies of 2026",
+        "original": "The Worst Movies of 2026",
+        "traffic": "Variety"
+      },
+      {
+        "title": "5 must-watch movies & TV shows streaming right now",
+        "original": "5 must-watch movies & TV shows streaming right now",
+        "traffic": "Boston.com"
+      },
+      {
+        "title": "The 10 Best HBO Max Shows of 2026",
+        "original": "The 10 Best HBO Max Shows of 2026",
+        "traffic": "Esquire"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-11",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Beyond the Stage: Marie Rader Series Brings Artists Into the Rowan Community",
         "original": "Beyond the Stage: Marie Rader Series Brings Artists Into the Rowan Community",
         "traffic": "Rowan Today"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-09",
-    "trends_br": [
-      {
-        "title": "Lá na Minha Terra: Confira quem canta a música de abertura e veja a trilha sonora",
-        "traffic": "Notícias da TV"
-      },
-      {
-        "title": "Capital Inicial grava ao vivo show em estádio de São Paulo, em junho de 2027, para documentar 45 anos de carreira",
-        "traffic": "G1"
-      },
-      {
-        "title": "Projeto aproxima adolescentes do Judiciário por meio do cinema em Vila Bela da Santíssima Trindade",
-        "traffic": "Poder Judiciário do Estado de Mato Grosso"
-      },
-      {
-        "title": "Fundart abre troca de ingressos para show de Jazz do “Arte Para Todos”",
-        "traffic": "Prefeitura de Ubatuba"
-      },
-      {
-        "title": "IX Mostra Sesc de Cinema chega às unidades do Sesc RJ",
-        "traffic": "Portal Sesc RJ"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Is 2026 the fakest year in music?",
-        "original": "Is 2026 the fakest year in music?",
-        "traffic": "Colorado Public Radio"
-      },
-      {
-        "title": "TCU Music, Fashion Researchers Team Up to Study Marching Band Uniform Safety",
-        "original": "TCU Music, Fashion Researchers Team Up to Study Marching Band Uniform Safety",
-        "traffic": "Texas Christian University"
-      },
-      {
-        "title": "ANNOUNCING THE 2027 LINE-UP OF THE TONE POET VINYL SERIES",
-        "original": "ANNOUNCING THE 2027 LINE-UP OF THE TONE POET VINYL SERIES",
-        "traffic": "Blue Note Records"
-      },
-      {
-        "title": "Laser Shows Return to McDonnell Planetarium in December, January",
-        "original": "Laser Shows Return to McDonnell Planetarium in December, January",
-        "traffic": "Saint Louis Science Center"
-      },
-      {
-        "title": "UCSB Department of Music Presents Fall 2026 Concert Series",
-        "original": "UCSB Department of Music Presents Fall 2026 Concert Series",
-        "traffic": "The Santa Barbara Independent"
       }
     ],
     "yt_br": [],
