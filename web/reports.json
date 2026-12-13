@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-13",
+    "trends_br": [
+      {
+        "title": "Henrique & Juliano: Paolla Oliveira e mais famosos curtem show da dupla no Maracanã",
+        "traffic": "Gshow"
+      },
+      {
+        "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, segunda, 14 de dezembro",
+        "traffic": "Notícias da TV"
+      },
+      {
+        "title": "TV Brasil: Cena Musical apresenta show exclusivo de jazz neste sábado",
+        "traffic": "Agência Brasil"
+      },
+      {
+        "title": "Música, lazer e economia criativa marcam primeiro Santos Sunset da temporada",
+        "traffic": "Prefeitura de Santos |"
+      },
+      {
+        "title": "Fim de semana tem feiras, música e atrações culturais em Campo Grande – CGNotícias",
+        "traffic": "Prefeitura de Campo Grande"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The Best Music Documentaries of 2026",
+        "original": "The Best Music Documentaries of 2026",
+        "traffic": "Rolling Stone"
+      },
+      {
+        "title": "The Best Ten TV Shows of 2026",
+        "original": "The Best Ten TV Shows of 2026",
+        "traffic": "The New Yorker"
+      },
+      {
+        "title": "CAR T-Cell Therapy Shows Survival Edge Over Allo-HCT in R/R Mantle Cell Lymphoma",
+        "original": "CAR T-Cell Therapy Shows Survival Edge Over Allo-HCT in R/R Mantle Cell Lymphoma",
+        "traffic": "CancerNetwork"
+      },
+      {
+        "title": "LET’S TALK | OPINION: Don we now our he-man Christmas movies",
+        "original": "LET’S TALK | OPINION: Don we now our he-man Christmas movies",
+        "traffic": "The Arkansas Democrat-Gazette"
+      },
+      {
+        "title": "NOTES: No. 8 UND closes 2026 with series finale against No. 4 UMD",
+        "original": "NOTES: No. 8 UND closes 2026 with series finale against No. 4 UMD",
+        "traffic": "University of North Dakota Athletics"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-12",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Entertainment 360 Acquires Max Stein’s Brigade",
         "original": "Entertainment 360 Acquires Max Stein’s Brigade",
         "traffic": "Deadline"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-10",
-    "trends_br": [
-      {
-        "title": "Shakira em Cariacica: estádio Kleber Andrade é reservado para show da cantora em janeiro",
-        "traffic": "G1"
-      },
-      {
-        "title": "Globo compra briga com Nordeste por causa de nova novela, ‘Lá na Minha Terra’",
-        "traffic": "VEJA"
-      },
-      {
-        "title": "Mostra de Cinema Infantil reúne estudantes de Penedo e Neópolis em manhã de cinema e interação",
-        "traffic": "Universidade Federal de Alagoas"
-      },
-      {
-        "title": "Sociedade Pelotense Música pela Música se apresenta no palco do Sete",
-        "traffic": "Prefeitura de Pelotas"
-      },
-      {
-        "title": "Jovens da Fundhas têm aula de música com artistas alemães",
-        "traffic": "Prefeitura de São José dos Campos"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Review: Amanda Gookin \"Forward Music Project 3.0\"",
-        "original": "Review: Amanda Gookin \"Forward Music Project 3.0\"",
-        "traffic": "I Care If You Listen"
-      },
-      {
-        "title": "Bringing Life into an Ancient Culture & Music",
-        "original": "Bringing Life into an Ancient Culture & Music",
-        "traffic": "WORT-FM 89.9"
-      },
-      {
-        "title": "EPCOT Festival of the Arts 2027 Disney on Broadway Concert Series Schedule",
-        "original": "EPCOT Festival of the Arts 2027 Disney on Broadway Concert Series Schedule",
-        "traffic": "Disney Parks Blog"
-      },
-      {
-        "title": "Is alternative music finally taking over the Latin Grammys?",
-        "original": "Is alternative music finally taking over the Latin Grammys?",
-        "traffic": "Colorado Public Radio"
-      },
-      {
-        "title": "Beyond the Stage: Marie Rader Series Brings Artists Into the Rowan Community",
-        "original": "Beyond the Stage: Marie Rader Series Brings Artists Into the Rowan Community",
-        "traffic": "Rowan Today"
       }
     ],
     "yt_br": [],
