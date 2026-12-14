@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-14",
+    "trends_br": [
+      {
+        "title": "Dança dos Famosos 2026: veja tudo que rolou na final!",
+        "traffic": "Gshow"
+      },
+      {
+        "title": "Mell Muzzillo vence a Dança dos Famosos 2026: 'Vitória nunca é só minha'",
+        "traffic": "UOL"
+      },
+      {
+        "title": "Dança dos Famosos 2026: saiba quem é o grande campeão da disputa",
+        "traffic": "Metrópoles"
+      },
+      {
+        "title": "Campeã! Mell Muzzillo é a grande vencedora da #DançaDosFamosos de 2026! A atriz e Dani Norton deram show no tango e no samba e alcançaram a nota de 139,2 pontos. Breno Ferreira e Jaque Paraense ficaram em segundo lugar com 139,1 pontos, e L",
+        "traffic": "Instagram"
+      },
+      {
+        "title": "Atriz Mell Muzzillo vence a Dança dos Famosos por um décimo sobre Breno Ferreira",
+        "traffic": "Jornal da Orla"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Movies that thrill and chill",
+        "original": "Movies that thrill and chill",
+        "traffic": "NPR"
+      },
+      {
+        "title": "The Best Music Books of 2026",
+        "original": "The Best Music Books of 2026",
+        "traffic": "Rolling Stone"
+      },
+      {
+        "title": "‘Dracula’ and ‘Frankenstein’ movies will enter the public domain in 2027",
+        "original": "‘Dracula’ and ‘Frankenstein’ movies will enter the public domain in 2027",
+        "traffic": "ABC7 Bay Area"
+      },
+      {
+        "title": "JonBenét Ramsey’s Family Says No One ‘Ever Contacted Us’ About Netflix Series: ‘When We Asked to See It First, Netflix Said No’",
+        "original": "JonBenét Ramsey’s Family Says No One ‘Ever Contacted Us’ About Netflix Series: ‘When We Asked to See It First, Netflix Said No’",
+        "traffic": "Variety"
+      },
+      {
+        "title": "Country music star on stepping away at 35: ‘Grateful that God turned it all around’",
+        "original": "Country music star on stepping away at 35: ‘Grateful that God turned it all around’",
+        "traffic": "PennLive.com"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-13",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "SIU Wind Ensemble pairs music and wine for ‘Variations on America’",
         "original": "SIU Wind Ensemble pairs music and wine for ‘Variations on America’",
         "traffic": "SIU News"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-11",
-    "trends_br": [
-      {
-        "title": "Cantora do Katseye faz show sentada após concussão e levanta debate sobre rotina exaustiva",
-        "traffic": "G1"
-      },
-      {
-        "title": "34º Festival MixBrasil reúne cinema, teatro, games e literatura em SP",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "Quinta no Cinema exibe curta goiano “Eu Não Nasci Para Isso” nesta quinta-feira (12) | Notícias | Cultura",
-        "traffic": "Prefeitura de Anápolis"
-      },
-      {
-        "title": "Dia Nacional da Música Instrumental Hermeto Pascoal vai a sanção",
-        "traffic": "Senado"
-      },
-      {
-        "title": "Exposição “Dia da Música – A música que nos move” é atração gratuita na Biblioteca Municipal de Sorocaba",
-        "traffic": "Prefeitura de Sorocaba"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Why Music Must Remain Human",
-        "original": "Why Music Must Remain Human",
-        "traffic": "The Boston Musical Intelligencer"
-      },
-      {
-        "title": "The Body Soundtrack: Listen to Every ’90s and Y2K ‘Turn Up’ Song from the Series",
-        "original": "The Body Soundtrack: Listen to Every ’90s and Y2K ‘Turn Up’ Song from the Series",
-        "traffic": "Netflix"
-      },
-      {
-        "title": "Gesa Pavilion Concert Series Welcomes New Concert Promoter",
-        "original": "Gesa Pavilion Concert Series Welcomes New Concert Promoter",
-        "traffic": "City of Spokane, Washington"
-      },
-      {
-        "title": "Taylor Swift Will Be Honored at THR's Women in Entertainment Gala",
-        "original": "Taylor Swift Will Be Honored at THR's Women in Entertainment Gala",
-        "traffic": "The Hollywood Reporter"
-      },
-      {
-        "title": "Entertainment 360 Acquires Max Stein’s Brigade",
-        "original": "Entertainment 360 Acquires Max Stein’s Brigade",
-        "traffic": "Deadline"
       }
     ],
     "yt_br": [],
