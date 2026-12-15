@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-15",
+    "trends_br": [
+      {
+        "title": "Conheça os vencedores do 17º Festival de Música Rádio Nacional",
+        "traffic": "Agência Brasil"
+      },
+      {
+        "title": "MC Carol cancela show após abaixo-assinado contra Réveillon em Maricá",
+        "traffic": "UOL"
+      },
+      {
+        "title": "Descubra os filmes e séries que todo mundo curtiu em 2026",
+        "traffic": "Netflix"
+      },
+      {
+        "title": "Mell Muzzillo vence a Dança dos Famosos 2026",
+        "traffic": "G1"
+      },
+      {
+        "title": "'O Último Voo da Nave': Xuxa anuncia show em Brasília e nova data em São Paulo; veja preços",
+        "traffic": "Exame"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The best TV shows and films of 2026, according to critic Erin Trahan",
+        "original": "The best TV shows and films of 2026, according to critic Erin Trahan",
+        "traffic": "WBUR"
+      },
+      {
+        "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+        "original": "China's economy shows continued weakness in November as key economic indicators disappoint",
+        "traffic": "CNBC"
+      },
+      {
+        "title": "The Best Overlooked Movies of 2026",
+        "original": "The Best Overlooked Movies of 2026",
+        "traffic": "Variety"
+      },
+      {
+        "title": "The 8 Best Movies to Stream This Month",
+        "original": "The 8 Best Movies to Stream This Month",
+        "traffic": "WIRED"
+      },
+      {
+        "title": "The Music Industry Is Getting an A.I. Remix",
+        "original": "The Music Industry Is Getting an A.I. Remix",
+        "traffic": "The New Yorker"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-14",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Movies You Need To See: Wildwood",
         "original": "Movies You Need To See: Wildwood",
         "traffic": "New Orleans Magazine"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-12",
-    "trends_br": [
-      {
-        "title": "Fundo Social: 2º Show de Prêmios acontece no dia 17/11 em prol da Apae",
-        "traffic": "Portal do Município de Piracicaba"
-      },
-      {
-        "title": "22 de junho deve se tornar o Dia Nacional da Música Instrumental Hermeto Pascoal",
-        "traffic": "Senado"
-      },
-      {
-        "title": "Festival de Cinema Italiano é destaque na programação do Cine Walmir Almeida",
-        "traffic": "Prefeitura de Aracaju"
-      },
-      {
-        "title": "XV Semana de Turismo debate sobre literatura, cinema e destinos turísticos - UFJF",
-        "traffic": "Universidade Federal de Juiz de Fora"
-      },
-      {
-        "title": "2º Festival Universitário de Artes da UFU reúne oficinas, teatro, música e performances",
-        "traffic": "Comunica UFU"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Kenny Loggins, Bucky Heard highlight Sunday's gameday entertainment",
-        "original": "Kenny Loggins, Bucky Heard highlight Sunday's gameday entertainment",
-        "traffic": "Raiders.com"
-      },
-      {
-        "title": "Teyonah Parris & Danielle Brooks To Star In ‘Before I Let Go’ Peacock Series Based On Kennedy Ryan’s Book",
-        "original": "Teyonah Parris & Danielle Brooks To Star In ‘Before I Let Go’ Peacock Series Based On Kennedy Ryan’s Book",
-        "traffic": "Deadline"
-      },
-      {
-        "title": "Hendrix faculty and students publish research connecting music and well-being",
-        "original": "Hendrix faculty and students publish research connecting music and well-being",
-        "traffic": "Hendrix College"
-      },
-      {
-        "title": "Made by Music: Dallas Turner Visits Electric Fetus & Talks Gameday Music & Unexpected Favorites",
-        "original": "Made by Music: Dallas Turner Visits Electric Fetus & Talks Gameday Music & Unexpected Favorites",
-        "traffic": "Minnesota Vikings"
-      },
-      {
-        "title": "SIU Wind Ensemble pairs music and wine for ‘Variations on America’",
-        "original": "SIU Wind Ensemble pairs music and wine for ‘Variations on America’",
-        "traffic": "SIU News"
       }
     ],
     "yt_br": [],
