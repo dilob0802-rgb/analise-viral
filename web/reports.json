@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-16",
+    "trends_br": [
+      {
+        "title": "'Rauls' lidera lista de séries de língua não inglesa mais vistas na Netflix",
+        "traffic": "UOL"
+      },
+      {
+        "title": "Quinta no Cinema encerra programação do ano com dois curtas-metragens nesta quinta-feira (17) | Notícias | Cultura",
+        "traffic": "Prefeitura de Anápolis"
+      },
+      {
+        "title": "\"Ele nos abençoou\", diz estudante de música que tocou para o papa",
+        "traffic": "Agência Brasil"
+      },
+      {
+        "title": "POLO DE MÚSICA DA FUNDEC CELEBRA 10 ANOS COM CONCERTO EM HOMENAGEM A BETH CARVALHO",
+        "traffic": "Prefeitura Municipal de Duque de Caxias"
+      },
+      {
+        "title": "Agenda cultural da Prefeitura no fim do ano traz programação natalina em destaque, cinema, literatura e exposições",
+        "traffic": "Portal da Prefeitura de Uberlândia"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Best Music of 2026",
+        "original": "Best Music of 2026",
+        "traffic": "The New York Times"
+      },
+      {
+        "title": "Cameron Diaz Embraces the Chaos: Bad Day Debuts at No. 1 in This Week’s Top 10",
+        "original": "Cameron Diaz Embraces the Chaos: Bad Day Debuts at No. 1 in This Week’s Top 10",
+        "traffic": "Netflix"
+      },
+      {
+        "title": "‘Expeditionary Force: The Animated Series’ in Production From Intelligent Animation (EXCLUSIVE)",
+        "original": "‘Expeditionary Force: The Animated Series’ in Production From Intelligent Animation (EXCLUSIVE)",
+        "traffic": "Variety"
+      },
+      {
+        "title": "Hallmark Movies Coming to Disney+ and Hulu, Starting With Holiday Titles",
+        "original": "Hallmark Movies Coming to Disney+ and Hulu, Starting With Holiday Titles",
+        "traffic": "The Hollywood Reporter"
+      },
+      {
+        "title": "PGA Tour adds 3M Open to Championship Series schedule beginning in 2028",
+        "original": "PGA Tour adds 3M Open to Championship Series schedule beginning in 2028",
+        "traffic": "PGA Tour"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-15",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Firkus to make NHL debut for Kraken in Global Series finale",
         "original": "Firkus to make NHL debut for Kraken in Global Series finale",
         "traffic": "NHL.com"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-13",
-    "trends_br": [
-      {
-        "title": "'Lá na Minha Terra': Mostrar na novela um Nordeste do atraso e a Faria Lima pulsante é vender que só um Brasil 'dá certo', diz pesquisador",
-        "traffic": "BBC"
-      },
-      {
-        "title": "Circuito Penedo de Cinema aproxima público das questões ambientais do Rio São Francisco",
-        "traffic": "Universidade Federal de Alagoas"
-      },
-      {
-        "title": "Sul-coreano vence Concurso de Música de Genebra; brasileiro Rafael Marino Arcaro fica em segundo",
-        "traffic": "CONCERTO | Home"
-      },
-      {
-        "title": "BK’ comemora 10 anos de ‘Castelos & Ruínas’ com show em Belo Horizonte",
-        "traffic": "SouBH"
-      },
-      {
-        "title": "Cineteatro Bento Quirino tem programação gratuita de cinema nesta sexta e sábado em Campinas",
-        "traffic": "Prefeitura de Campinas"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "The Compton Cowboys Round Up Their Top 6 Netflix Streams",
-        "original": "The Compton Cowboys Round Up Their Top 6 Netflix Streams",
-        "traffic": "Netflix"
-      },
-      {
-        "title": "Van Zandt's education initiative gets music back in school and students interested in class",
-        "original": "Van Zandt's education initiative gets music back in school and students interested in class",
-        "traffic": "WUSF"
-      },
-      {
-        "title": "From 'Avengers Endgame' to 'End of Oak Street' 10 movies to stream now",
-        "original": "From 'Avengers Endgame' to 'End of Oak Street' 10 movies to stream now",
-        "traffic": "USA Today"
-      },
-      {
-        "title": "Music program strikes a chord with incarcerated individuals",
-        "original": "Music program strikes a chord with incarcerated individuals",
-        "traffic": "The University of North Carolina at Chapel Hill"
-      },
-      {
-        "title": "Movies You Need To See: Wildwood",
-        "original": "Movies You Need To See: Wildwood",
-        "traffic": "New Orleans Magazine"
       }
     ],
     "yt_br": [],
