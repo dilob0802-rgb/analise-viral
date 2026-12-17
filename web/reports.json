@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-17",
+    "trends_br": [
+      {
+        "title": "Show de Shakira não será mais na praia de Balneário Camboriú, diz prefeita; novo local é incerto",
+        "traffic": "G1"
+      },
+      {
+        "title": "Show de Shakira no Réveillon de Balneário pode ser cancelado; entenda",
+        "traffic": "SBT News"
+      },
+      {
+        "title": "Quinta no Cinema encerra programação do ano com curta-metragem “As Curvas de Niemeyer” nesta quinta-feira (17)",
+        "traffic": "Prefeitura de Anápolis"
+      },
+      {
+        "title": "Show de Shakira no Réveillon não será mais realizado na praia de Balneário Camboriú",
+        "traffic": "Exame"
+      },
+      {
+        "title": "Escolas Municipais de Música e Teatro encerram atividades de 2026 com apresentações artísticas, em Barreiras",
+        "traffic": "Prefeitura de Barreiras – BA"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The best movies and TV of the year, picked for you by NPR critics",
+        "original": "The best movies and TV of the year, picked for you by NPR critics",
+        "traffic": "NPR"
+      },
+      {
+        "title": "The Worst TV Shows of 2026",
+        "original": "The Worst TV Shows of 2026",
+        "traffic": "Variety"
+      },
+      {
+        "title": "Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store",
+        "original": "Receive Play! Pokémon Prize Pack Series Ten at Your Local Play! Pokémon Store",
+        "traffic": "Pokemon.com"
+      },
+      {
+        "title": "Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout",
+        "original": "Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout",
+        "traffic": "TechCrunch"
+      },
+      {
+        "title": "Music Feature: Best Vocal Jazz Recordings of 2026",
+        "original": "Music Feature: Best Vocal Jazz Recordings of 2026",
+        "traffic": "The Arts Fuse"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-16",
     "trends_br": [
       {
@@ -1534,60 +1588,6 @@
         "title": "Fied",
         "original": "Fied",
         "traffic": "Chase Center"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-14",
-    "trends_br": [
-      {
-        "title": "Show da Xuxa em BH: metrô terá funcionamento ampliado e ônibus extras circularão; veja esquema de trânsito",
-        "traffic": "G1"
-      },
-      {
-        "title": "TV Brasil apresenta show do Bossacucanova no Cena Musical deste sábado",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "Prefeitura de Florianópolis banca o show mais caro de Ana Castela contratado por órgãos públicos",
-        "traffic": "ICL Notícias"
-      },
-      {
-        "title": "'Lá na Minha Terra': Mostrar na novela um Nordeste do atraso e a Faria Lima pulsante é vender que só um Brasil 'dá certo', diz pesquisador",
-        "traffic": "BBC"
-      },
-      {
-        "title": "Música chiclete: entenda por que ela gruda na sua mente",
-        "traffic": "CNN Brasil"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Retailers are turning to entertainment to win shoppers’ attention",
-        "original": "Retailers are turning to entertainment to win shoppers’ attention",
-        "traffic": "CNBC"
-      },
-      {
-        "title": "Ryan Trares: Christmas music to the rescue",
-        "original": "Ryan Trares: Christmas music to the rescue",
-        "traffic": "Daily Journal"
-      },
-      {
-        "title": "Today’s famous birthdays list for November 14, 2026 includes celebrities Olga Kurylenko, Patrick Warburton",
-        "original": "Today’s famous birthdays list for November 14, 2026 includes celebrities Olga Kurylenko, Patrick Warburton",
-        "traffic": "Cleveland.com"
-      },
-      {
-        "title": "Liberty music alumni amplify Christ in film scoring careers",
-        "original": "Liberty music alumni amplify Christ in film scoring careers",
-        "traffic": "Liberty University"
-      },
-      {
-        "title": "Firkus to make NHL debut for Kraken in Global Series finale",
-        "original": "Firkus to make NHL debut for Kraken in Global Series finale",
-        "traffic": "NHL.com"
       }
     ],
     "yt_br": [],
