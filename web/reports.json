@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-18",
+    "trends_br": [
+      {
+        "title": "TCE cobra explicações de Balneário Camboriú sobre cancelamento de show de Shakira em praia no Réveillon",
+        "traffic": "G1"
+      },
+      {
+        "title": "Show do Alok provoca bloqueios de trânsito neste sábadoNotícia",
+        "traffic": "Secretaria Municipal de Defesa Social e Trânsito"
+      },
+      {
+        "title": "Teatro, dança, humor e música movimentam a agenda cultural de sexta-feira (18) – CGNotícias",
+        "traffic": "Prefeitura de Campo Grande"
+      },
+      {
+        "title": "Adriana Bombom volta a se apresentar com Xuxa em show no Maracanã; veja novidades",
+        "traffic": "UOL"
+      },
+      {
+        "title": "Natal na Casa de Cuidados do Ceará tem música, apresentações e ações de humanização",
+        "traffic": "Governo do Estado do Ceará"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "12 Acclaimed Animated Movies That Are Drawing Rave Reviews",
+        "original": "12 Acclaimed Animated Movies That Are Drawing Rave Reviews",
+        "traffic": "Netflix"
+      },
+      {
+        "title": "20 Marvel Movies and Shows You Should Watch Before Seeing ‘Avengers: Doomsday’",
+        "original": "20 Marvel Movies and Shows You Should Watch Before Seeing ‘Avengers: Doomsday’",
+        "traffic": "People.com"
+      },
+      {
+        "title": "Dick's Picks Series of Archival Grateful Dead Shows Will Visit May 1978 for Vol. 62 and Bonus Disc",
+        "original": "Dick's Picks Series of Archival Grateful Dead Shows Will Visit May 1978 for Vol. 62 and Bonus Disc",
+        "traffic": "Relix"
+      },
+      {
+        "title": "What the rise of microdramas tells us about the entertainment industry (Rebroadcast)",
+        "original": "What the rise of microdramas tells us about the entertainment industry (Rebroadcast)",
+        "traffic": "1A | Speak Freely"
+      },
+      {
+        "title": "Five Free Movies to Stream Now",
+        "original": "Five Free Movies to Stream Now",
+        "traffic": "The New York Times"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-17",
     "trends_br": [
       {
@@ -1536,60 +1590,6 @@
       }
     ],
     "trends_global": [],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-15",
-    "trends_br": [
-      {
-        "title": "Shakira é confirmada em Salvador para show na Arena Fonte Nova em janeiro",
-        "traffic": "G1"
-      },
-      {
-        "title": "Gurupi 68 Anos: Show de Joelma reúne milhares de fãs no Parque de Exposições; programação também teve entrega do bolo e cantatas de Natal",
-        "traffic": "Prefeitura de Gurupi"
-      },
-      {
-        "title": "Filho de Ivete Sangalo e Daniel Cady diz ter canções prontas para lançar: 'Vou construir minha carreira devagarzinho'",
-        "traffic": "UOL"
-      },
-      {
-        "title": "De Anitta a Cristiano Ronaldo: quanto valem os famosos disputados por marcas",
-        "traffic": "VEJA"
-      },
-      {
-        "title": "Amizades rompidas: relembre famosos que cortaram a relação",
-        "traffic": "CNN Brasil"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Country music world rocked by deaths of 2 legends: ‘This loss is lasting’",
-        "original": "Country music world rocked by deaths of 2 legends: ‘This loss is lasting’",
-        "traffic": "PennLive.com"
-      },
-      {
-        "title": "How AI Helps Me Find the Right TV Shows at the Right Times",
-        "original": "How AI Helps Me Find the Right TV Shows at the Right Times",
-        "traffic": "WSJ"
-      },
-      {
-        "title": "Inside the First AI Music Awards, a Chaotic Evening Attempting to Normalize Tech-Assisted Tunes",
-        "original": "Inside the First AI Music Awards, a Chaotic Evening Attempting to Normalize Tech-Assisted Tunes",
-        "traffic": "Variety"
-      },
-      {
-        "title": "Pitch Perfect: The 20 Best Music Schools in the World",
-        "original": "Pitch Perfect: The 20 Best Music Schools in the World",
-        "traffic": "The Hollywood Reporter"
-      },
-      {
-        "title": "Fied",
-        "original": "Fied",
-        "traffic": "Chase Center"
-      }
-    ],
     "yt_br": [],
     "yt_global": []
   }
