@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-19",
+    "trends_br": [],
+    "trends_global": [
+      {
+        "title": "OPINION | PHILIP MARTIN: What’s wrong with the movies nowadays?",
+        "original": "OPINION | PHILIP MARTIN: What’s wrong with the movies nowadays?",
+        "traffic": "The Arkansas Democrat-Gazette"
+      },
+      {
+        "title": "11 favorite movies to watch from 2026, according to our experts",
+        "original": "11 favorite movies to watch from 2026, according to our experts",
+        "traffic": "PBS"
+      },
+      {
+        "title": "AI Detection Is The Breakout Music Technology Of 2026",
+        "original": "AI Detection Is The Breakout Music Technology Of 2026",
+        "traffic": "Forbes"
+      },
+      {
+        "title": "BGS Class of 2026: The Year in Roots Music",
+        "original": "BGS Class of 2026: The Year in Roots Music",
+        "traffic": "The Bluegrass Situation"
+      },
+      {
+        "title": "Frozen Soul Music: A chat with Johan Ohlsson about taking the music of the past into a bright new future",
+        "original": "Frozen Soul Music: A chat with Johan Ohlsson about taking the music of the past into a bright new future",
+        "traffic": "The Big Takeover"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-18",
     "trends_br": [
       {
@@ -1562,34 +1595,6 @@
         "traffic": "USA Today"
       }
     ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-16",
-    "trends_br": [
-      {
-        "title": "Pista Baile Black recebe 17 horas ininterruptas de música preta no Festival da Consciência Negra",
-        "traffic": "Prefeitura de São Paulo"
-      },
-      {
-        "title": "Várzea Paulista participa da 11ª Mostra de Cinema Chinês com duas exibições gratuitas",
-        "traffic": "Prefeitura de Várzea Paulista"
-      },
-      {
-        "title": "Pinacoteca recebe 16ª Mostra de Cinema e Direitos Humanos, com filmes e debates sobre protagonismo das pessoas idosas",
-        "traffic": "Governo do Estado do Ceará"
-      },
-      {
-        "title": "Baile do Havaí vai reunir gerações em uma tarde de música e diversão",
-        "traffic": "Prefeitura de Cotia"
-      },
-      {
-        "title": "Música, teatro e alegria marcam programação do Natal do Bem",
-        "traffic": "Goias.GOV"
-      }
-    ],
-    "trends_global": [],
     "yt_br": [],
     "yt_global": []
   }
