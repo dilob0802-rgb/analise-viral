@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-20",
+    "trends_br": [
+      {
+        "title": "Show de Shakira em Fortaleza volta a vender ingressos; confira setores e preços",
+        "traffic": "G1"
+      },
+      {
+        "title": "Seresta de Rua encerra programação de 2026 com música, tradição e participação popular em Lagarto",
+        "traffic": "Prefeitura de Lagarto"
+      },
+      {
+        "title": "Famoso Quem: Descubra pela foto de infância quem é essa pessoa que marcou gerações",
+        "traffic": "UOL"
+      },
+      {
+        "title": "Natal da Nossa Gente leva música, dança e diversão à área central e ao bairro Umbu em Alvorada",
+        "traffic": "Prefeitura Municipal Alvorada"
+      },
+      {
+        "title": "Baile da Melhor Idade reúne moradores em noite de música e confraternização em Japeri",
+        "traffic": "Prefeitura Municipal de Japeri"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Linda Holmes's favorite movies and TV of 2026",
+        "original": "Linda Holmes's favorite movies and TV of 2026",
+        "traffic": "NPR"
+      },
+      {
+        "title": "Scary Moments in Music",
+        "original": "Scary Moments in Music",
+        "traffic": "The Boston Musical Intelligencer"
+      },
+      {
+        "title": "‘Scribe On A Vibe’: Vivien Goldman’s On Her Five Decades Of Music Writing",
+        "original": "‘Scribe On A Vibe’: Vivien Goldman’s On Her Five Decades Of Music Writing",
+        "traffic": "Forbes"
+      },
+      {
+        "title": "Country music’s most unlikeable singer? There’s actually a ranking for that",
+        "original": "Country music’s most unlikeable singer? There’s actually a ranking for that",
+        "traffic": "PennLive.com"
+      },
+      {
+        "title": "Albany International Airport, Metroland Now launch live holiday music series",
+        "original": "Albany International Airport, Metroland Now launch live holiday music series",
+        "traffic": "Times Union"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-19",
     "trends_br": [],
     "trends_global": [
@@ -1539,60 +1593,6 @@
         "title": "WBTV, Paramount TV studios to merge into single entity",
         "original": "WBTV, Paramount TV studios to merge into single entity",
         "traffic": "Bay News 9"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-17",
-    "trends_br": [
-      {
-        "title": "CINE SOBRE RODAS LEVA SESSÕES GRATUITAS DE CINEMA AO BAIRRO CÉU AZUL NESTE FIM DE SEMANA",
-        "traffic": "Prefeitura Municipal de Valparaíso de Goiás"
-      },
-      {
-        "title": "Jonathan Ferr estreia em Fortaleza com show domingo (22) no Cineteatro São Luiz",
-        "traffic": "Governo do Estado do Ceará"
-      },
-      {
-        "title": "Notícias - Festival de Culturas Pretas recebe show do Pagode da 27 nesta sexta-feira (20/11)",
-        "traffic": "Prefeitura de Mogi das Cruzes -"
-      },
-      {
-        "title": "14º Festival de Música Erudita do Espírito Santo inaugura projeto Orquestras em Rede",
-        "traffic": "CONCERTO | Home"
-      },
-      {
-        "title": "Primeiros detalhes sobre o MLB The Show 27",
-        "traffic": "PlayStation.Blog BR"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "School Phone Bans Are Gradually Improving Test Scores, New Evidence Shows",
-        "original": "School Phone Bans Are Gradually Improving Test Scores, New Evidence Shows",
-        "traffic": "The New York Times"
-      },
-      {
-        "title": "‘Ted’ Animated Series Drops Foul-Mouthed, Pot-Filled First Trailer",
-        "original": "‘Ted’ Animated Series Drops Foul-Mouthed, Pot-Filled First Trailer",
-        "traffic": "Variety"
-      },
-      {
-        "title": "Isomorphic Labs announces Series C investment round",
-        "original": "Isomorphic Labs announces Series C investment round",
-        "traffic": "Isomorphic Labs"
-      },
-      {
-        "title": "Pitt State announces lineup of holiday music performances",
-        "original": "Pitt State announces lineup of holiday music performances",
-        "traffic": "Pittsburg State University"
-      },
-      {
-        "title": "Entertainment News",
-        "original": "Entertainment News",
-        "traffic": "USA Today"
       }
     ],
     "yt_br": [],
