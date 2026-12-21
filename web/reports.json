@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-21",
+    "trends_br": [
+      {
+        "title": "Prefeitura de Sorocaba distribui 1 mil vouchers para cinema",
+        "traffic": "Prefeitura de Sorocaba"
+      },
+      {
+        "title": "Prefeitura promove cursos de dança, música, teatro e artes visuais para crianças de 5 a 12 anos",
+        "traffic": "Prefeitura"
+      },
+      {
+        "title": "Bárbara Borges rebate críticas após ver show de Xuxa na plateia: \"Ninguém sabe o que vivi\"",
+        "traffic": "CNN Brasil"
+      },
+      {
+        "title": "Letícia Spiller volta como Paquita em show da Xuxa no Maracanã e enlouquece fãs: 'Pra sempre Pastel'",
+        "traffic": "Gshow"
+      },
+      {
+        "title": "Bella Campos curte noite de samba com namorada na quadra da Mangueira",
+        "traffic": "UOL"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
+        "original": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
+        "traffic": "The New York Times"
+      },
+      {
+        "title": "The 10 Best TV Shows of 2026",
+        "original": "The 10 Best TV Shows of 2026",
+        "traffic": "Esquire"
+      },
+      {
+        "title": "Sony Interactive Entertainment and MIT CSAIL bring The Nexus of Games and AI back for a third year",
+        "original": "Sony Interactive Entertainment and MIT CSAIL bring The Nexus of Games and AI back for a third year",
+        "traffic": "Sony Interactive Entertainment"
+      },
+      {
+        "title": "The 50 best TV shows of 2026: No 1 – Furious",
+        "original": "The 50 best TV shows of 2026: No 1 – Furious",
+        "traffic": "The Guardian"
+      },
+      {
+        "title": "Music for Wandering",
+        "original": "Music for Wandering",
+        "traffic": "LACMA"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-20",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "Mia Lovell returns to Nitro Motorsports for 2027 ARCA Menards Series West campaign",
         "original": "Mia Lovell returns to Nitro Motorsports for 2027 ARCA Menards Series West campaign",
         "traffic": "arcaracing.com"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-18",
-    "trends_br": [
-      {
-        "title": "Portal UFS - Filme produzido na UFS vence Circuito Penedo de Cinema",
-        "traffic": "Portal UFS"
-      },
-      {
-        "title": "Com música, cinema e debate, Arapiraca celebra Dia da Consciência Negra - Home",
-        "traffic": "Prefeitura de Arapiraca"
-      },
-      {
-        "title": "Cinema do Dragão recebe 20º FOR RAINBOW e apresenta programação especial Cinemas Negros em Perspectivas",
-        "traffic": "Governo do Estado do Ceará"
-      },
-      {
-        "title": "Pianista Sonia Rubinsky é eleita para a Academia Brasileira de Música",
-        "traffic": "CONCERTO | Home"
-      },
-      {
-        "title": "Chapecó abre programação de Natal com show nacional",
-        "traffic": "Prefeitura de Chapecó"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "'GTA 6' on Xbox Series S: How well it actually runs",
-        "original": "'GTA 6' on Xbox Series S: How well it actually runs",
-        "traffic": "Mashable"
-      },
-      {
-        "title": "Newly reopened Forest Theater will host a music video festival this weekend",
-        "original": "Newly reopened Forest Theater will host a music video festival this weekend",
-        "traffic": "www.kera.org"
-      },
-      {
-        "title": "‘Grendel’ Animated Series Based On Dark Horse Comic Greenlighted At Netflix",
-        "original": "‘Grendel’ Animated Series Based On Dark Horse Comic Greenlighted At Netflix",
-        "traffic": "Deadline"
-      },
-      {
-        "title": "Mercury Music Picks: The Reunion of Sallie Ford & the Sound Outside, a Yussef Dayes Listening Party, and Growing Pains",
-        "original": "Mercury Music Picks: The Reunion of Sallie Ford & the Sound Outside, a Yussef Dayes Listening Party, and Growing Pains",
-        "traffic": "Portland Mercury"
-      },
-      {
-        "title": "WBTV, Paramount TV studios to merge into single entity",
-        "original": "WBTV, Paramount TV studios to merge into single entity",
-        "traffic": "Bay News 9"
       }
     ],
     "yt_br": [],
