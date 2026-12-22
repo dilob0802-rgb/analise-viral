@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-22",
+    "trends_br": [
+      {
+        "title": "'A música toca onde o medicamento não toca': como canções ajudam pacientes e familiares no enfrentamento ao câncer",
+        "traffic": "G1"
+      },
+      {
+        "title": "Prefeitura de Sorocaba distribui 1 mil vouchers para cinema",
+        "traffic": "Prefeitura de Sorocaba"
+      },
+      {
+        "title": "Grupo Sonoridade Autista leva música e inclusão à celebração de Natal da Fiocruz",
+        "traffic": "Prefeitura Municipal de Eusébio"
+      },
+      {
+        "title": "Réveillon terá show pirotécnico com efeitos visuais na Boca da Barra",
+        "traffic": "Prefeitura de Itanhaém"
+      },
+      {
+        "title": "Da briga entre Richarlison e Belle ao xixi no carro: por que famosos se expõem tanto nas redes?",
+        "traffic": "UOL"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The 10 best Black Christmas movies of all time | Black US culture",
+        "original": "The 10 best Black Christmas movies of all time | Black US culture",
+        "traffic": "The Guardian"
+      },
+      {
+        "title": "2026 REWIND – Upstate Beat: An amazing year on the local music scene",
+        "original": "2026 REWIND – Upstate Beat: An amazing year on the local music scene",
+        "traffic": "Greenville Journal"
+      },
+      {
+        "title": "Commentary: Breaking up Christmas: Beautiful music in the 'middle of nowhere'",
+        "original": "Commentary: Breaking up Christmas: Beautiful music in the 'middle of nowhere'",
+        "traffic": "Iowa Capital Dispatch"
+      },
+      {
+        "title": "USSPACECOM hosts fourth wargame in APOLLO INSIGHT series focused on space support to trans",
+        "original": "USSPACECOM hosts fourth wargame in APOLLO INSIGHT series focused on space support to trans",
+        "traffic": "U.S. Space Command (.mil)"
+      },
+      {
+        "title": "The Best Christmas Movies That Celebrate Family and Faith",
+        "original": "The Best Christmas Movies That Celebrate Family and Faith",
+        "traffic": "Institute for Family Studies"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-21",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "5 leadership lessons the music industry taught me",
         "original": "5 leadership lessons the music industry taught me",
         "traffic": "Fast Company"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-19",
-    "trends_br": [
-      {
-        "title": "Cinema Walmir Almeida destaca animação franco-brasileira e drama chileno na programação semanal",
-        "traffic": "Prefeitura de Aracaju"
-      },
-      {
-        "title": "Festival de música e dança no Rio de Janeiro valoriza cultura negra",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "Pingo de Fortaleza celebra 45 anos de trajetória artística em show gratuito promovido pela Vila da Música, em Crato",
-        "traffic": "Governo do Estado do Ceará"
-      },
-      {
-        "title": "Na Ufam, Mostra de Cinema Indigena apresenta retrospectiva do cinema Matis, entre os dias 23 e 27 de novembro",
-        "traffic": "UFAM"
-      },
-      {
-        "title": "Conservatório de Música apresenta legado de compositores negros sergipanos a estudantes da rede pública",
-        "traffic": "Secretaria de Estado da Educação de Sergipe"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Making Music with Matt Persin",
-        "original": "Making Music with Matt Persin",
-        "traffic": "Door County Pulse"
-      },
-      {
-        "title": "Review: I Play Rocky — Movies for the Rest of Us with Bill Newcott",
-        "original": "Review: I Play Rocky — Movies for the Rest of Us with Bill Newcott",
-        "traffic": "The Saturday Evening Post"
-      },
-      {
-        "title": "Taylor Swift & Jack Antonoff, Ludwig Göransson Win at 2026 Hollywood Music in Media Awards: Full Winners List",
-        "original": "Taylor Swift & Jack Antonoff, Ludwig Göransson Win at 2026 Hollywood Music in Media Awards: Full Winners List",
-        "traffic": "Billboard"
-      },
-      {
-        "title": "Music taste should not be a ‘niche off’",
-        "original": "Music taste should not be a ‘niche off’",
-        "traffic": "Daily Trojan"
-      },
-      {
-        "title": "Mia Lovell returns to Nitro Motorsports for 2027 ARCA Menards Series West campaign",
-        "original": "Mia Lovell returns to Nitro Motorsports for 2027 ARCA Menards Series West campaign",
-        "traffic": "arcaracing.com"
       }
     ],
     "yt_br": [],
