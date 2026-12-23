@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-23",
+    "trends_br": [
+      {
+        "title": "Show de Shakira no ES é cancelado; saiba como ter o reembolso do ingresso",
+        "traffic": "G1"
+      },
+      {
+        "title": "Cinema do Dragão encerra o ano com sessão especial de “FOLHAS DE OUTONO” e filmes cearenses em cartaz",
+        "traffic": "Governo do Estado do Ceará"
+      },
+      {
+        "title": "Copacabana terá show gratuito com Zeca, Alcione e Jorge Aragão no Natal",
+        "traffic": "CNN Brasil"
+      },
+      {
+        "title": "Cinema Walmir Almeida exibe “Duna: Parte Três”, “Covarde” e documentário sobre Belchior",
+        "traffic": "Prefeitura de Aracaju"
+      },
+      {
+        "title": "Abertas as inscrições para 10ª edição da Mostra de Cinema Negro Egbé",
+        "traffic": "Agência Brasil"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The Best International TV Shows of 2026",
+        "original": "The Best International TV Shows of 2026",
+        "traffic": "Variety"
+      },
+      {
+        "title": "Clint Eastwood’s 10 best movies, from Dirty Harry to Unforgiven",
+        "original": "Clint Eastwood’s 10 best movies, from Dirty Harry to Unforgiven",
+        "traffic": "The Guardian"
+      },
+      {
+        "title": "The Very Best Vermont Music of 2026",
+        "original": "The Very Best Vermont Music of 2026",
+        "traffic": "Seven Days Vermont"
+      },
+      {
+        "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+        "original": "Travis Scott teases GTA 6 music video with Lucia actress",
+        "traffic": "BBC"
+      },
+      {
+        "title": "Celebrity tributes for Clint Eastwood pour in",
+        "original": "Celebrity tributes for Clint Eastwood pour in",
+        "traffic": "The Detroit News"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-22",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "Asking Eric: Music question causes racial offense",
         "original": "Asking Eric: Music question causes racial offense",
         "traffic": "Chicago Tribune"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-20",
-    "trends_br": [
-      {
-        "title": "'Não dá para sudestino escrever para nordestino', diz atriz ao criticar novela da Globo",
-        "traffic": "UOL"
-      },
-      {
-        "title": "Jovens quilombolas levam suas histórias ao cinema em mostra inédita na Chapada Diamantina",
-        "traffic": "ba.gov.br"
-      },
-      {
-        "title": "SP: empreendedorismo, marcha e música marcam Dia da Consciência Negra",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "ZZ Top faz show em SP neste sábado após mais de 16 anos longe do Brasil; veja horários e ingressos",
-        "traffic": "G1"
-      },
-      {
-        "title": "Prévia da 16ª Mostra de Cinema e Direitos Humanos: oficina gratuita de audiovisual em Natal está com inscrições abertas",
-        "traffic": "www.gov.br"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Melania: the series review – so bad it robbed me of my capacity to discern time and space",
-        "original": "Melania: the series review – so bad it robbed me of my capacity to discern time and space",
-        "traffic": "The Guardian"
-      },
-      {
-        "title": "How Orchestra Noir turned classical music into a cultural movement",
-        "original": "How Orchestra Noir turned classical music into a cultural movement",
-        "traffic": "NPR"
-      },
-      {
-        "title": "The Melania Series Has One Accidental Purpose",
-        "original": "The Melania Series Has One Accidental Purpose",
-        "traffic": "Mother Jones"
-      },
-      {
-        "title": "DSBF Final: Aeneas completes series sweep",
-        "original": "DSBF Final: Aeneas completes series sweep",
-        "traffic": "State of Delaware News (.gov)"
-      },
-      {
-        "title": "5 leadership lessons the music industry taught me",
-        "original": "5 leadership lessons the music industry taught me",
-        "traffic": "Fast Company"
       }
     ],
     "yt_br": [],
