@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-26",
+    "trends_br": [
+      {
+        "title": "Zeca Pagodinho, Alcione e Jorge Aragão se reúnem em show gratuito de Natal em Copacabana neste sábado",
+        "traffic": "G1"
+      },
+      {
+        "title": "Quais são os livros que conquistaram as celebridades em 2026",
+        "traffic": "UOL"
+      },
+      {
+        "title": "Ex-consultora da Cacau Show curte cobertura no Rio enquanto Justiça bloqueia R$ 194,6 mil",
+        "traffic": "BPMoney"
+      },
+      {
+        "title": "Entenda como ex-consultora da Cacau Show desviava dinheiro de franqueados",
+        "traffic": "Metrópoles"
+      },
+      {
+        "title": "Retrospectiva: as Melhores Séries de 2026, Segundo a Forbes Brasil",
+        "traffic": "Forbes Brasil"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "‘Harry Potter’ and the Curse of the Former Fan",
+        "original": "‘Harry Potter’ and the Curse of the Former Fan",
+        "traffic": "The New York Times"
+      },
+      {
+        "title": "Ella Langley May Make Grammy History For Country Music",
+        "original": "Ella Langley May Make Grammy History For Country Music",
+        "traffic": "Forbes"
+      },
+      {
+        "title": "WHERE I’M WRITING FROM | OPINION: My favorite 2026 books, movies, music — and more",
+        "original": "WHERE I’M WRITING FROM | OPINION: My favorite 2026 books, movies, music — and more",
+        "traffic": "The Arkansas Democrat-Gazette"
+      },
+      {
+        "title": "Detroit said goodbye to 3 electronic music pioneers in 2026",
+        "original": "Detroit said goodbye to 3 electronic music pioneers in 2026",
+        "traffic": "Michigan Advance"
+      },
+      {
+        "title": "The Funniest Movies of the Year Were Not the Ones That You’d Expect",
+        "original": "The Funniest Movies of the Year Were Not the Ones That You’d Expect",
+        "traffic": "Slate"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-25",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "VCSU Music Presents 5 Concerts from Dec. 1-11",
         "original": "VCSU Music Presents 5 Concerts from Dec. 1-11",
         "traffic": "Valley City State University"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-23",
-    "trends_br": [
-      {
-        "title": "Grandes filmes, grandes trilhas: Gil, Caetano e a música no cinema",
-        "traffic": "Itaú Cultural"
-      },
-      {
-        "title": "Shakira no Réveillon de Balneário Camboriú: ingressos, local e tudo o que já se sabe do megashow",
-        "traffic": "G1"
-      },
-      {
-        "title": "Banda de Música da Base Aérea de Manaus realiza concerto no Teatro Amazonas em homenagem aos 120 anos do 14-Bis – Força Aérea Brasileira",
-        "traffic": "Força Aérea Brasileira"
-      },
-      {
-        "title": "Escola de Música de Biguaçu apresenta recital gratuito de violão nesta terça-feira (24)",
-        "traffic": "Prefeitura de Biguaçu"
-      },
-      {
-        "title": "Abertura natalina em Chapecó tem show e luzes natalinas",
-        "traffic": "Prefeitura de Chapecó"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Series F (Building the digital front door)",
-        "original": "Series F (Building the digital front door)",
-        "traffic": "Sierra AI Agents"
-      },
-      {
-        "title": "New Mexico teacher vacancy rate declines, annual report shows",
-        "original": "New Mexico teacher vacancy rate declines, annual report shows",
-        "traffic": "Source New Mexico"
-      },
-      {
-        "title": "Second annual A FLY Christmas returns to Mars Music Hall Dec. 5",
-        "original": "Second annual A FLY Christmas returns to Mars Music Hall Dec. 5",
-        "traffic": "City of Huntsville (.gov)"
-      },
-      {
-        "title": "Warner And Sony’s Earnings Reveal What Lies Ahead For The Music Business: Surging Profits",
-        "original": "Warner And Sony’s Earnings Reveal What Lies Ahead For The Music Business: Surging Profits",
-        "traffic": "Forbes"
-      },
-      {
-        "title": "Black Friday and Cyber Monday Deals at Hershey Entertainment Venues",
-        "original": "Black Friday and Cyber Monday Deals at Hershey Entertainment Venues",
-        "traffic": "Hershey Blog"
       }
     ],
     "yt_br": [],
