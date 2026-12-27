@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-27",
+    "trends_br": [
+      {
+        "title": "Frank Ocean lança música inédita após seis anos sem novidades",
+        "traffic": "G1"
+      },
+      {
+        "title": "Show de Águas leva em uma única noite 10 mil espectadores ao Parque Tingui",
+        "traffic": "Prefeitura de Curitiba"
+      },
+      {
+        "title": "Justiça determina que EBC explique transmissão de show de Roger Waters",
+        "traffic": "Brasil de Fato"
+      },
+      {
+        "title": "Polêmicas dos famosos: relembre declarações que marcaram 2026",
+        "traffic": "UOL"
+      },
+      {
+        "title": "Tumulto antes de show deixa 21 mortos por esmagamento em Camarões",
+        "traffic": "CNN Brasil"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The 45 Most Anticipated TV Shows of 2027",
+        "original": "The 45 Most Anticipated TV Shows of 2027",
+        "traffic": "Time Magazine"
+      },
+      {
+        "title": "I saw 78 movies in theaters this year. Here's what the experience taught me.",
+        "original": "I saw 78 movies in theaters this year. Here's what the experience taught me.",
+        "traffic": "Times Union"
+      },
+      {
+        "title": "The 15 best Netflix TV shows of 2026",
+        "original": "The 15 best Netflix TV shows of 2026",
+        "traffic": "Mashable"
+      },
+      {
+        "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+        "original": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+        "traffic": "Forbes"
+      },
+      {
+        "title": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+        "original": "‘Drained of all colour and magic’: why do modern films and TV shows look so washed out?",
+        "traffic": "The Guardian"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-26",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "\"Movies by Moonlight\" Outdoor Movie Event at Sandy Creek Park",
         "original": "\"Movies by Moonlight\" Outdoor Movie Event at Sandy Creek Park",
         "traffic": "Athens-Clarke County"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-24",
-    "trends_br": [
-      {
-        "title": "Show Safra Mato Grosso apresenta novidades para a edição de 2027",
-        "traffic": "Prefeitura de Lucas do Rio Verde"
-      },
-      {
-        "title": "Festival Cinema Negro em Ação chega à sétima edição em Porto Alegre",
-        "traffic": "cultura.rs.gov.br"
-      },
-      {
-        "title": "Resumo de A Dona do Pedaço: Próximo capítulo da novela, quarta, 25 de novembro",
-        "traffic": "Notícias da TV"
-      },
-      {
-        "title": "Samba de raiz reúne grande público em programação especial do “Música na Praça”",
-        "traffic": "Prefeitura de São Pedro da Aldeia"
-      },
-      {
-        "title": "Itapipoca conecta formação e arte em 8ª Semana da Música",
-        "traffic": "Home — IFCE"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "In 'GTA VI,' every stolen car is a music discovery machine",
-        "original": "In 'GTA VI,' every stolen car is a music discovery machine",
-        "traffic": "NPR"
-      },
-      {
-        "title": "ARCA Menards Series East and West 2027 schedules announced",
-        "original": "ARCA Menards Series East and West 2027 schedules announced",
-        "traffic": "arcaracing.com"
-      },
-      {
-        "title": "‘Aquamarine’ TV Series Greenlit at Disney+, Disney Channel",
-        "original": "‘Aquamarine’ TV Series Greenlit at Disney+, Disney Channel",
-        "traffic": "Variety"
-      },
-      {
-        "title": "The 6 Best Shows of November, Hands-Down",
-        "original": "The 6 Best Shows of November, Hands-Down",
-        "traffic": "PureWow"
-      },
-      {
-        "title": "VCSU Music Presents 5 Concerts from Dec. 1-11",
-        "original": "VCSU Music Presents 5 Concerts from Dec. 1-11",
-        "traffic": "Valley City State University"
       }
     ],
     "yt_br": [],
