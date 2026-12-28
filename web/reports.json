@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-28",
+    "trends_br": [
+      {
+        "title": "Cinema 2027: confira as principais estreias de filmes no mês de janeiro",
+        "traffic": "Ingresso.com"
+      },
+      {
+        "title": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
+        "traffic": "Agência Brasil"
+      },
+      {
+        "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, segunda, 28 de dezembro",
+        "traffic": "Notícias da TV"
+      },
+      {
+        "title": "Virginia, Vini Jr., Gi Cordeiro e Erika Januza: veja destino dos famosos para o Réveillon",
+        "traffic": "Gshow"
+      },
+      {
+        "title": "Com Sidney Magal, Verão da OSBA 2027 celebra o amor, a música clássica e o Carnaval",
+        "traffic": "ba.gov.br"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The 40 Most Anticipated Movies of 2027",
+        "original": "The 40 Most Anticipated Movies of 2027",
+        "traffic": "Time Magazine"
+      },
+      {
+        "title": "Best Netflix movies of 2026, now streaming",
+        "original": "Best Netflix movies of 2026, now streaming",
+        "traffic": "Mashable"
+      },
+      {
+        "title": "Best Movies Of 2026 In The English Language",
+        "original": "Best Movies Of 2026 In The English Language",
+        "traffic": "Deadline"
+      },
+      {
+        "title": "‘Bridgerton’ boss previews ‘hardcore yearning’ in Francesca and Michaela’s ‘slow burn’ love story (exclusive)",
+        "original": "‘Bridgerton’ boss previews ‘hardcore yearning’ in Francesca and Michaela’s ‘slow burn’ love story (exclusive)",
+        "traffic": "Entertainment Weekly"
+      },
+      {
+        "title": "The 20 Best Horror Movies of 2026: Ranked",
+        "original": "The 20 Best Horror Movies of 2026: Ranked",
+        "traffic": "PHANTASMAG"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-27",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "NOTES: No. 4 UND hosts Lindenwood for Thanksgiving Weekend series - University of North Dakota Athletics",
         "original": "NOTES: No. 4 UND hosts Lindenwood for Thanksgiving Weekend series - University of North Dakota Athletics",
         "traffic": "University of North Dakota Athletics"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-25",
-    "trends_br": [
-      {
-        "title": "É #FAKE mensagem de WhatsApp sobre promoção da Cacau Show com brinde de Natal; trata-se de golpe",
-        "traffic": "G1"
-      },
-      {
-        "title": "Cerveja na Barão terá show internacional gratuito e programação musical no Parque da Uva",
-        "traffic": "Prefeitura de Jundiaí"
-      },
-      {
-        "title": "Mostra (R)Existe Cinema em Ubatuba chega à Videoteca Lúcio Braun em dezembro",
-        "traffic": "Prefeitura de Caraguatatuba"
-      },
-      {
-        "title": "Projeto Nossa Tela leva sessões gratuitas de cinema a cinco praças da Zona Leste de São Paulo",
-        "traffic": "Prefeitura de São Paulo"
-      },
-      {
-        "title": "Banda de Música da PMCE celebra 172 anos com concerto no Cineteatro São Luiz e participação especial da cantora Eliane",
-        "traffic": "Polícia Militar do Ceará"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "They were cast out by the Christian music industry. Now they're speaking out",
-        "original": "They were cast out by the Christian music industry. Now they're speaking out",
-        "traffic": "NPR"
-      },
-      {
-        "title": "All 17 Quentin Tarantino Movies, Ranked From Worst to Best",
-        "original": "All 17 Quentin Tarantino Movies, Ranked From Worst to Best",
-        "traffic": "The Hollywood Reporter"
-      },
-      {
-        "title": "The 10 best movies and TV shows to stream this Thanksgiving weekend",
-        "original": "The 10 best movies and TV shows to stream this Thanksgiving weekend",
-        "traffic": "Business Insider"
-      },
-      {
-        "title": "Union County to Host “Music of the American Revolution” at Trailside on December 5",
-        "original": "Union County to Host “Music of the American Revolution” at Trailside on December 5",
-        "traffic": "County of Union, New Jersey"
-      },
-      {
-        "title": "\"Movies by Moonlight\" Outdoor Movie Event at Sandy Creek Park",
-        "original": "\"Movies by Moonlight\" Outdoor Movie Event at Sandy Creek Park",
-        "traffic": "Athens-Clarke County"
       }
     ],
     "yt_br": [],
