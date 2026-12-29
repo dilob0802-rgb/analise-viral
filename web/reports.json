@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-29",
+    "trends_br": [
+      {
+        "title": "Estrutura para show de Shakira começa a ser montada na Arena Castelão, em Fortaleza; veja imagens",
+        "traffic": "G1"
+      },
+      {
+        "title": "Show de Marcos Lessa é destaque na programação de férias do Vem pro Parque, no Cocó",
+        "traffic": "Governo do Estado do Ceará"
+      },
+      {
+        "title": "Show pirotécnico do Santos Réveillon 2027 entra na reta final de preparação",
+        "traffic": "Prefeitura de Santos |"
+      },
+      {
+        "title": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
+        "traffic": "Agência Brasil"
+      },
+      {
+        "title": "Show de Águas leva em uma única noite 10 mil espectadores ao Parque Tingui",
+        "traffic": "Prefeitura de Curitiba"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Best Movies of 2026",
+        "original": "Best Movies of 2026",
+        "traffic": "Style Weekly"
+      },
+      {
+        "title": "5 of the best philosophical TV shows and movies this year",
+        "original": "5 of the best philosophical TV shows and movies this year",
+        "traffic": "Big Think"
+      },
+      {
+        "title": "'Harry Potter' TV series brings record audience to HBO",
+        "original": "'Harry Potter' TV series brings record audience to HBO",
+        "traffic": "Reuters"
+      },
+      {
+        "title": "Big Blue Preview: Kentucky vs. Penn State (Music City Bowl)",
+        "original": "Big Blue Preview: Kentucky vs. Penn State (Music City Bowl)",
+        "traffic": "UKAthletics"
+      },
+      {
+        "title": "The 20 best British TV shows of 2026",
+        "original": "The 20 best British TV shows of 2026",
+        "traffic": "Mashable"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-28",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "Liz Harris: Music for Two Films About Water Album Review",
         "original": "Liz Harris: Music for Two Films About Water Album Review",
         "traffic": "Pitchfork"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-26",
-    "trends_br": [
-      {
-        "title": "Festival de Música Rádio Nacional celebra 90 anos da emissora com show",
-        "traffic": "Agência Brasil"
-      },
-      {
-        "title": "Veja como comprar ingressos para show de Shakira em Salvador; preços variam entre R$ 295 e R$ 2.600",
-        "traffic": "G1"
-      },
-      {
-        "title": "Fim! A liquidação da Escola de Música de Piracicaba",
-        "traffic": "CONCERTO | Home"
-      },
-      {
-        "title": "Resumo de A Dona do Pedaço: Próximo capítulo da novela, sexta, 27 de novembro",
-        "traffic": "Notícias da TV"
-      },
-      {
-        "title": "Expo São Miguel 2026 começa hoje (26) com show de Zé Neto & Cristiano",
-        "traffic": "Prefeitura Municipal de São Miguel do Iguaçu"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "The 8 best movies to watch this Thanksgiving",
-        "original": "The 8 best movies to watch this Thanksgiving",
-        "traffic": "National News Desk"
-      },
-      {
-        "title": "Wu-Tang Clan kicks off Thanksgiving Day football halftime shows",
-        "original": "Wu-Tang Clan kicks off Thanksgiving Day football halftime shows",
-        "traffic": "Yahoo Sports"
-      },
-      {
-        "title": "'Friday Night Lights' tops poll ranking 21st-century sports shows",
-        "original": "'Friday Night Lights' tops poll ranking 21st-century sports shows",
-        "traffic": "ESPN"
-      },
-      {
-        "title": "NFL Thanksgiving Day Halftime Shows Boast A Star-Studded Lineup: Here’s Who’s Performing",
-        "original": "NFL Thanksgiving Day Halftime Shows Boast A Star-Studded Lineup: Here’s Who’s Performing",
-        "traffic": "Forbes"
-      },
-      {
-        "title": "NOTES: No. 4 UND hosts Lindenwood for Thanksgiving Weekend series - University of North Dakota Athletics",
-        "original": "NOTES: No. 4 UND hosts Lindenwood for Thanksgiving Weekend series - University of North Dakota Athletics",
-        "traffic": "University of North Dakota Athletics"
       }
     ],
     "yt_br": [],
