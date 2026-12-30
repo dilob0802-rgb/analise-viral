@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-30",
+    "trends_br": [
+      {
+        "title": "Prêmio Açorianos de Música destaca os melhores de 2026",
+        "traffic": "Prefeitura de Porto Alegre"
+      },
+      {
+        "title": "‘Show da Virada 2027’ na Globo terá Djavan, Simone Mendes, Pedro Sampaio, Xande de Pilares e Grupo Revelação; saiba onde assistir e horários",
+        "traffic": "Globo"
+      },
+      {
+        "title": "Famosos que morreram em 2026: Dolly Parton, Laura Cardoso, Manoel Carlos e mais",
+        "traffic": "CNN Brasil"
+      },
+      {
+        "title": "Domingo no Jardim estreia série de homenagens a Tom Jobim com show de Marcos Ariel",
+        "traffic": "www.gov.br"
+      },
+      {
+        "title": "10 cenas de filmes que combinam Música e Cinema perfeitamente",
+        "traffic": "Tenho Mais Discos Que Amigos"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More",
+        "original": "Best Movies of 2026 Now Streaming: 'Obsession,' 'The Drama' and More",
+        "traffic": "Variety"
+      },
+      {
+        "title": "Screen Time’s Favorite Movies of 2026",
+        "original": "Screen Time’s Favorite Movies of 2026",
+        "traffic": "New Orleans Magazine"
+      },
+      {
+        "title": "The 10 Best TV Shows of 2026",
+        "original": "The 10 Best TV Shows of 2026",
+        "traffic": "boardroom.tv"
+      },
+      {
+        "title": "The Best Movies of 2026",
+        "original": "The Best Movies of 2026",
+        "traffic": "AZ Family"
+      },
+      {
+        "title": "The 28 Most Anticipated TV Shows of 2027",
+        "original": "The 28 Most Anticipated TV Shows of 2027",
+        "traffic": "The Hollywood Reporter"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-29",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "By the numbers: 2026 O’Reilly Series, Truck Series season",
         "original": "By the numbers: 2026 O’Reilly Series, Truck Series season",
         "traffic": "NASCAR.com"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-27",
-    "trends_br": [
-      {
-        "title": "21º Festival Audiovisual Internacional Comunicurtas UEPB promove acesso ao cinema para estudantes da rede pública",
-        "traffic": "UEPB"
-      },
-      {
-        "title": "Mostra Timonense de Humor reunirá teatro, música e cultura popular",
-        "traffic": "Prefeitura de Timon"
-      },
-      {
-        "title": "IX Colóquio Internacional de Cinema e História promove debates e exibições de filmes paranaenses",
-        "traffic": "Universidade Federal do Paraná"
-      },
-      {
-        "title": "Com filmes de 84 países, Festival de Cinema Escolar de Alvorada premia melhores produções da 12ª edição",
-        "traffic": "Prefeitura Municipal Alvorada"
-      },
-      {
-        "title": "Concerto gratuito marca encerramento dos Cursos Livres de Música no dia 9 de dezembro",
-        "traffic": "Sesc MA"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "7 New Movies Our Critics Are Talking About This Week",
-        "original": "7 New Movies Our Critics Are Talking About This Week",
-        "traffic": "The New York Times"
-      },
-      {
-        "title": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
-        "original": "Cozy escapism or festive trash? How Netflix holiday movies took over Christmas",
-        "traffic": "The Guardian"
-      },
-      {
-        "title": "The Best Movies of 2026: Hollywood Bounces Back",
-        "original": "The Best Movies of 2026: Hollywood Bounces Back",
-        "traffic": "WSJ"
-      },
-      {
-        "title": "Movies You Need To See: The Further Mis-Adventures Of Cliff Booth",
-        "original": "Movies You Need To See: The Further Mis-Adventures Of Cliff Booth",
-        "traffic": "New Orleans Magazine"
-      },
-      {
-        "title": "Liz Harris: Music for Two Films About Water Album Review",
-        "original": "Liz Harris: Music for Two Films About Water Album Review",
-        "traffic": "Pitchfork"
       }
     ],
     "yt_br": [],
