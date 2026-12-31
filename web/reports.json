@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-31",
+    "trends_br": [
+      {
+        "title": "TCDF proíbe pagamentos para show de Léo Santana no Réveillon 2027",
+        "traffic": "Metrópoles"
+      },
+      {
+        "title": "Celebra Niterói reúne artistas da música gospel na Praia de Icaraí",
+        "traffic": "Prefeitura Municipal de Niterói"
+      },
+      {
+        "title": "Onde os famosos vão passar o Réveillon 2027? Virginia Fonseca, Ana Castela e mais celebridades",
+        "traffic": "O GLOBO"
+      },
+      {
+        "title": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
+        "traffic": "Agência Brasil"
+      },
+      {
+        "title": "Japão recebe 2027 com show de 2.027 drones; veja imagens",
+        "traffic": "InfoMoney"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "MIKE AT THE MOVIES: The Best Movies of 2026",
+        "original": "MIKE AT THE MOVIES: The Best Movies of 2026",
+        "traffic": "Door County Pulse"
+      },
+      {
+        "title": "One Opinion: My 10 favorite movies of 2026",
+        "original": "One Opinion: My 10 favorite movies of 2026",
+        "traffic": "Fayetteville Flyer"
+      },
+      {
+        "title": "The worst movies of 2026",
+        "original": "The worst movies of 2026",
+        "traffic": "AZ Family"
+      },
+      {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "original": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "traffic": "The Guardian"
+      },
+      {
+        "title": "Damon Wise’s Top 10 International Movies Of 2026",
+        "original": "Damon Wise’s Top 10 International Movies Of 2026",
+        "traffic": "Deadline"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-30",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames",
         "original": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames",
         "traffic": "Bleacher Report"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-28",
-    "trends_br": [
-      {
-        "title": "Final da Libertadores e show de Seal no Nubank Parque mobilizam esquema especial de segurança na Zona Oeste de SP",
-        "traffic": "G1"
-      },
-      {
-        "title": "Festival de música e cultura ocupa o Parque da Genaro, na Zona Sul, neste sábado (28)",
-        "traffic": "Prefeitura"
-      },
-      {
-        "title": "Vai passar novela hoje? Confira como fica a programação com a Libertadores",
-        "traffic": "viva.com.br"
-      },
-      {
-        "title": "Apesar da chuva, Expo São Miguel 2026 reúne bom público na abertura do rodeio e show de Panda",
-        "traffic": "Prefeitura Municipal de São Miguel do Iguaçu"
-      },
-      {
-        "title": "Estudantes de Coxim viajam 253 km para ir ao cinema pela primeira vez",
-        "traffic": "Campo Grande News"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "“The Sound of Music” Milwaukee reviewed by Frank Meccia",
-        "original": "“The Sound of Music” Milwaukee reviewed by Frank Meccia",
-        "traffic": "AROUND THE TOWN CHICAGO"
-      },
-      {
-        "title": "Opinion | I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
-        "original": "Opinion | I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
-        "traffic": "The New York Times"
-      },
-      {
-        "title": "Deck the halls with jazz, Bach and a little crunk: Holiday music preview, part 1",
-        "original": "Deck the halls with jazz, Bach and a little crunk: Holiday music preview, part 1",
-        "traffic": "Evanston RoundTable"
-      },
-      {
-        "title": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
-        "original": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
-        "traffic": "CBS Sports"
-      },
-      {
-        "title": "By the numbers: 2026 O’Reilly Series, Truck Series season",
-        "original": "By the numbers: 2026 O’Reilly Series, Truck Series season",
-        "traffic": "NASCAR.com"
       }
     ],
     "yt_br": [],
