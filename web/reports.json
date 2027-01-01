@@ -1,5 +1,59 @@
 [
   {
+    "date": "2027-01-01",
+    "trends_br": [
+      {
+        "title": "VÍDEO: Cleitinho faz show de mais de 1h no Réveillon e anima público com pagode, axé e sertanejo em MG",
+        "traffic": "G1"
+      },
+      {
+        "title": "Réveillon em Copacabana tem show com 2.027 drones; assista",
+        "traffic": "Poder360"
+      },
+      {
+        "title": "São Vicente celebra chegada de 2027 com fogos, música e segurança",
+        "traffic": "Prefeitura de São Vicente"
+      },
+      {
+        "title": "A cinco dias da posse, Cleitinho agita show da virada em Divinópolis/MG",
+        "traffic": "Congresso em Foco"
+      },
+      {
+        "title": "Turistas e moradores celebram Réveillon 2027 com música e céu iluminado no litoral de SFI",
+        "traffic": "Prefeitura Municipal de São Francisco de Itabapoana -"
+      }
+    ],
+    "trends_global": [
+      {
+        "title": "The 20 Best Movies of 2026",
+        "original": "The 20 Best Movies of 2026",
+        "traffic": "Rough Draft Atlanta"
+      },
+      {
+        "title": "The 40 Most Anticipated TV Shows of 2027",
+        "original": "The 40 Most Anticipated TV Shows of 2027",
+        "traffic": "TheWrap"
+      },
+      {
+        "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+        "original": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+        "traffic": "Deadline"
+      },
+      {
+        "title": "The 50 Most Anticipated Movies of 2027",
+        "original": "The 50 Most Anticipated Movies of 2027",
+        "traffic": "Rolling Stone"
+      },
+      {
+        "title": "Your guide to 2027 movie release dates",
+        "original": "Your guide to 2027 movie release dates",
+        "traffic": "Entertainment Weekly"
+      }
+    ],
+    "yt_br": [],
+    "yt_global": []
+  },
+  {
     "date": "2026-12-31",
     "trends_br": [
       {
@@ -1539,60 +1593,6 @@
         "title": "What to Watch: The 14 Best Movies and TV Shows of November",
         "original": "What to Watch: The 14 Best Movies and TV Shows of November",
         "traffic": "WSJ"
-      }
-    ],
-    "yt_br": [],
-    "yt_global": []
-  },
-  {
-    "date": "2026-11-29",
-    "trends_br": [
-      {
-        "title": "Sob chuva, reclamações e tensões, Maria Bethânia se impõe em festival no Rio em show com canções de Roberto Carlos e duetos com Vanessa da Mata",
-        "traffic": "G1"
-      },
-      {
-        "title": "Resumo de ‘Quem Ama Cuida’: capítulos de 30/11 a 5/12/2026",
-        "traffic": "Capricho"
-      },
-      {
-        "title": "Kwesny e Daniel Lopes apresentam “KD o Show?” no Teatro Municipal na próxima quarta-feira (02)",
-        "traffic": "Prefeitura de São Pedro da Aldeia"
-      },
-      {
-        "title": "Burger King, Cacau Show e Ítalo são algumas empresas com vagas no Emprega Curitiba",
-        "traffic": "Prefeitura de Curitiba"
-      },
-      {
-        "title": "Expo São Miguel 2026 celebra os 65 anos do município com rodeio e show de Danilo & Davi",
-        "traffic": "Prefeitura Municipal de São Miguel do Iguaçu"
-      }
-    ],
-    "trends_global": [
-      {
-        "title": "Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets",
-        "original": "Botched air base plot shows Iran’s ambitions and limits in hitting U.S. targets",
-        "traffic": "The Washington Post"
-      },
-      {
-        "title": "Survivor Series 2026 takeaways: Keys is angling for a shot at Reigns' title",
-        "original": "Survivor Series 2026 takeaways: Keys is angling for a shot at Reigns' title",
-        "traffic": "ESPN"
-      },
-      {
-        "title": "Music Reviews: ‘Fear of Music’ by Talking Heads (Box Set), plus Left Arm Tan and the High Spirits",
-        "original": "Music Reviews: ‘Fear of Music’ by Talking Heads (Box Set), plus Left Arm Tan and the High Spirits",
-        "traffic": "Americana Highways"
-      },
-      {
-        "title": "UH Hilo concert band returns after 20 years",
-        "original": "UH Hilo concert band returns after 20 years",
-        "traffic": "University of Hawaii System"
-      },
-      {
-        "title": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames",
-        "original": "Everything Triple H, WWE Got Right and Fumbled During 2026 Survivor Series WarGames",
-        "traffic": "Bleacher Report"
       }
     ],
     "yt_br": [],
